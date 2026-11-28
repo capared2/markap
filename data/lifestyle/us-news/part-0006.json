@@ -1,8 +1,8 @@
 {
   "category": "lifestyle/us-news",
   "part": 6,
-  "count": 20,
-  "updated_at": "2026-11-27T22:33:42.168973Z",
+  "count": 21,
+  "updated_at": "2026-11-28T16:41:34.960764Z",
   "articles": [
     {
       "id": "she-had-trouble-paying-the-rent-and-built-herself-a-15-square-meter-tiny-house-on-wheels-for-30-000-she-travels-across-the-united-states-spending-700-on-gas",
@@ -1567,6 +1567,70 @@
       "is_premium": false,
       "source": "marca.com",
       "scraped_at": "2026-11-27T22:32:01.441796Z"
+    },
+    {
+      "id": "a-cyberattack-compromises-the-security-of-a-key-united-states-air-force-platform",
+      "url": "https://www.marca.com/en/lifestyle/us-news/2026/11/28/a-cyberattack-compromises-the-security-of-a-key-united-states-air-force-platform.html",
+      "source_url": "https://www.marca.com/en/lifestyle/us-news/2026/11/28/a-cyberattack-compromises-the-security-of-a-key-united-states-air-force-platform.html",
+      "category": "lifestyle/us-news",
+      "category_path": [
+        "en",
+        "lifestyle",
+        "us-news"
+      ],
+      "section": "US News",
+      "content_type": null,
+      "breadcrumbs": [
+        "Home",
+        "Lifestyle",
+        "US News"
+      ],
+      "title": "A cyberattack compromises the security of a key United States Air Force platform",
+      "standfirst": "The intrusion into Cloud One, an infrastructure that stores military information and sensitive data, has put technological systems on alert",
+      "summary": "The intrusion into Cloud One, an infrastructure that stores military information and sensitive data, has put technological systems on alert",
+      "body": "T he United States Air Force's computer systems have suffered a security breach after a group of hackers managed to penetrate Cloud One, one of the main digital platforms of the U.S. military. The intrusion may have exposed military information and sensitive personal data, although it is still unknown how much information has been compromised and who is behind the attack.\n\nThe breach was detected over the past month as part of infrastructure upgrade work, according to reports published by U.S. media outlets such as NBC News and PBS. A White House official confirmed the incident, while military authorities have avoided providing details about the possible consequences for national security.\n\nA platform that manages strategic military information\n\nCloud One, launched in 2017, centralizes numerous technological services of the Air Force. Its infrastructure combines resources from major companies such as Microsoft, Amazon, Oracle and Alphabet to support applications related to personnel management, payroll, logistics, and aircraft maintenance.\n\nAmong its most sensitive functions are the command and control systems that collect information from North American air defense radars. It also makes it possible to track bombs and missiles at more than 200 U.S. military installations around the world.\n\nTechnology company Leidos took over primary management of Cloud One in May, after being awarded a $454.9 million contract to modernize and strengthen the security of these services. For the moment, the company has not wanted to comment on the incident and has referred questions to the military authorities.\n\nThe identity of the attackers and the scope of the intrusion remain unclear. Nor has it been publicly confirmed that documents or data were stolen. The Air Force has stated that it does not comment on vulnerabilities or the operational status of its networks, although it maintains that it takes ongoing measures to protect its systems.\n\nThe episode comes amid a series of cyber incidents against U.S. federal agencies. Among those affected are the FBI, the CIA, and the Office of the Director of National Intelligence. This chain of attacks has heightened concern over the protection of the country's digital infrastructure.",
+      "paragraphs": [
+        "T he United States Air Force's computer systems have suffered a security breach after a group of hackers managed to penetrate Cloud One, one of the main digital platforms of the U.S. military. The intrusion may have exposed military information and sensitive personal data, although it is still unknown how much information has been compromised and who is behind the attack.",
+        "The breach was detected over the past month as part of infrastructure upgrade work, according to reports published by U.S. media outlets such as NBC News and PBS. A White House official confirmed the incident, while military authorities have avoided providing details about the possible consequences for national security.",
+        "A platform that manages strategic military information",
+        "Cloud One, launched in 2017, centralizes numerous technological services of the Air Force. Its infrastructure combines resources from major companies such as Microsoft, Amazon, Oracle and Alphabet to support applications related to personnel management, payroll, logistics, and aircraft maintenance.",
+        "Among its most sensitive functions are the command and control systems that collect information from North American air defense radars. It also makes it possible to track bombs and missiles at more than 200 U.S. military installations around the world.",
+        "Technology company Leidos took over primary management of Cloud One in May, after being awarded a $454.9 million contract to modernize and strengthen the security of these services. For the moment, the company has not wanted to comment on the incident and has referred questions to the military authorities.",
+        "The identity of the attackers and the scope of the intrusion remain unclear. Nor has it been publicly confirmed that documents or data were stolen. The Air Force has stated that it does not comment on vulnerabilities or the operational status of its networks, although it maintains that it takes ongoing measures to protect its systems.",
+        "The episode comes amid a series of cyber incidents against U.S. federal agencies. Among those affected are the FBI, the CIA, and the Office of the Director of National Intelligence. This chain of attacks has heightened concern over the protection of the country's digital infrastructure."
+      ],
+      "word_count": 346,
+      "authors": [
+        "Austin Caldwell"
+      ],
+      "tags": [
+        "US News"
+      ],
+      "published_at": "2026-11-28T11:42:12Z",
+      "modified_at": "2026-11-28T11:42:12Z",
+      "language": "en-US",
+      "images": [
+        {
+          "url": "https://e00-xlk-ue-marca-en.uecdn.es/files/article_main_microformat/uploads/2026/11/28/6b0abdc33f605.jpeg",
+          "caption": ""
+        },
+        {
+          "url": "https://e00-xlk-ue-marca-en.uecdn.es/files/article_main_microformat_4_3/uploads/2026/11/28/6b0abdc33f605.jpeg",
+          "caption": ""
+        },
+        {
+          "url": "https://e00-xlk-ue-marca-en.uecdn.es/files/article_main_microformat_1_1/uploads/2026/11/28/6b0abdc33f605.jpeg",
+          "caption": ""
+        },
+        {
+          "url": "https://e00-xlk-ue-marca-en.uecdn.es/uploads/2026/11/28/6b0abdc33f605.jpeg",
+          "caption": "A cyberattack compromises the security of a key United States Air Force platform."
+        }
+      ],
+      "videos": [],
+      "is_premium": false,
+      "source": "marca.com",
+      "scraped_at": "2026-11-28T16:39:57.975347Z"
     }
   ]
 }
