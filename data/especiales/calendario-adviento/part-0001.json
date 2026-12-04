@@ -1,8 +1,8 @@
 {
   "category": "especiales/calendario-adviento",
   "part": 1,
-  "count": 3,
-  "updated_at": "2026-12-03T09:52:44.842504Z",
+  "count": 4,
+  "updated_at": "2026-12-04T07:10:56.331035Z",
   "articles": [
     {
       "id": "entrevista-carlos-sainz.shtml",
@@ -134,6 +134,50 @@
       "is_premium": false,
       "source": "marca.com",
       "scraped_at": "2026-12-03T09:52:12.599528Z"
+    },
+    {
+      "id": "entrevista-pedro-porro.shtml",
+      "url": "https://www.marca.com/especiales/calendario-adviento/entrevista-pedro-porro.shtml",
+      "source_url": "https://www.marca.com/especiales/calendario-adviento/entrevista-pedro-porro.shtml",
+      "category": "especiales/calendario-adviento",
+      "category_path": [
+        "especiales",
+        "calendario-adviento"
+      ],
+      "section": "Entrevista a Pedro Porro | Calendario de Adviento de MARCA.com",
+      "content_type": null,
+      "breadcrumbs": [],
+      "title": "Entrevista a Pedro Porro | Calendario de Adviento de MARCA.com - Marca.com",
+      "standfirst": "",
+      "summary": "Volvíamos a Londres. Apenas un mes después de charlar con David Raya, MARCA ponía rumbo a Inglaterra para entrevistar a Pedro Porro. Todo un campeón del mundo, nombrado mejor lateral derecho en el Mundial, nos recibía en su casa para hablar de sus orígenes, de la Selección, del Tottenham, de su familia, de su nuevo vino... Todo ello antes de jugar un billar, un ping-pong y visitar el gimnasio del internacional español.",
+      "body": "Pedro Porro, mejor lateral derecho en el Mundial\n\nVolvíamos a Londres. Apenas un mes después de charlar con David Raya, MARCA ponía rumbo a Inglaterra para entrevistar a Pedro Porro. Todo un campeón del mundo, nombrado mejor lateral derecho en el Mundial, nos recibía en su casa para hablar de sus orígenes, de la Selección, del Tottenham, de su familia, de su nuevo vino... Todo ello antes de jugar un billar, un ping-pong y visitar el gimnasio del internacional español.\n\n\"Aún no me creo que soy campeón del mundo\"",
+      "paragraphs": [
+        "Pedro Porro, mejor lateral derecho en el Mundial",
+        "Volvíamos a Londres. Apenas un mes después de charlar con David Raya, MARCA ponía rumbo a Inglaterra para entrevistar a Pedro Porro. Todo un campeón del mundo, nombrado mejor lateral derecho en el Mundial, nos recibía en su casa para hablar de sus orígenes, de la Selección, del Tottenham, de su familia, de su nuevo vino... Todo ello antes de jugar un billar, un ping-pong y visitar el gimnasio del internacional español.",
+        "\"Aún no me creo que soy campeón del mundo\""
+      ],
+      "word_count": 89,
+      "authors": [],
+      "tags": [
+        "porro"
+      ],
+      "published_at": null,
+      "modified_at": "2026-12-03T11:34:07Z",
+      "language": "es",
+      "images": [
+        {
+          "url": "https://objetos-xlk.estaticos-marca.com/files/article_main_microformat/uploads/2026/12/03/6b1153a52f86f.jpeg",
+          "caption": ""
+        },
+        {
+          "url": "https://e00-especiales-marca.uecdn.es/calendario-adviento/images/2026/pedro-porro/apertura.jpg",
+          "caption": "“Aún no me creo que soy campeón del mundo”"
+        }
+      ],
+      "videos": [],
+      "is_premium": false,
+      "source": "marca.com",
+      "scraped_at": "2026-12-04T07:08:09.084853Z"
     }
   ]
 }
