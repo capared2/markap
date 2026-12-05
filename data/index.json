@@ -1,12 +1,12 @@
 {
   "source": "marca.com",
-  "generated_at": "2026-12-05T00:41:00.204703Z",
-  "total_articles": 60732,
+  "generated_at": "2026-12-05T10:11:30.007920Z",
+  "total_articles": 60821,
   "total_categories": 512,
   "categories": [
     {
       "category": "mx/futbol",
-      "articles": 5154,
+      "articles": 5166,
       "files": [
         {
           "file": "mx/futbol/part-0001.json",
@@ -214,13 +214,13 @@
         },
         {
           "file": "mx/futbol/part-0052.json",
-          "count": 54
+          "count": 66
         }
       ]
     },
     {
       "category": "tiramillas/sociedad",
-      "articles": 2060,
+      "articles": 2064,
       "files": [
         {
           "file": "tiramillas/sociedad/part-0001.json",
@@ -304,13 +304,13 @@
         },
         {
           "file": "tiramillas/sociedad/part-0021.json",
-          "count": 60
+          "count": 64
         }
       ]
     },
     {
       "category": "motor/formula1",
-      "articles": 2023,
+      "articles": 2024,
       "files": [
         {
           "file": "motor/formula1/part-0001.json",
@@ -394,7 +394,7 @@
         },
         {
           "file": "motor/formula1/part-0021.json",
-          "count": 23
+          "count": 24
         }
       ]
     },
@@ -560,7 +560,7 @@
     },
     {
       "category": "futbol",
-      "articles": 1665,
+      "articles": 1668,
       "files": [
         {
           "file": "futbol/part-0001.json",
@@ -628,13 +628,13 @@
         },
         {
           "file": "futbol/part-0017.json",
-          "count": 65
+          "count": 68
         }
       ]
     },
     {
       "category": "futbol/real-madrid",
-      "articles": 1413,
+      "articles": 1418,
       "files": [
         {
           "file": "futbol/real-madrid/part-0001.json",
@@ -694,13 +694,13 @@
         },
         {
           "file": "futbol/real-madrid/part-0015.json",
-          "count": 13
+          "count": 18
         }
       ]
     },
     {
       "category": "mx/actualidad",
-      "articles": 1256,
+      "articles": 1258,
       "files": [
         {
           "file": "mx/actualidad/part-0001.json",
@@ -752,13 +752,13 @@
         },
         {
           "file": "mx/actualidad/part-0013.json",
-          "count": 56
+          "count": 58
         }
       ]
     },
     {
       "category": "tiramillas/politica",
-      "articles": 1127,
+      "articles": 1130,
       "files": [
         {
           "file": "tiramillas/politica/part-0001.json",
@@ -806,13 +806,13 @@
         },
         {
           "file": "tiramillas/politica/part-0012.json",
-          "count": 27
+          "count": 30
         }
       ]
     },
     {
       "category": "tiramillas/economia",
-      "articles": 1043,
+      "articles": 1044,
       "files": [
         {
           "file": "tiramillas/economia/part-0001.json",
@@ -856,13 +856,13 @@
         },
         {
           "file": "tiramillas/economia/part-0011.json",
-          "count": 43
+          "count": 44
         }
       ]
     },
     {
       "category": "futbol/barcelona",
-      "articles": 1016,
+      "articles": 1018,
       "files": [
         {
           "file": "futbol/barcelona/part-0001.json",
@@ -906,13 +906,13 @@
         },
         {
           "file": "futbol/barcelona/part-0011.json",
-          "count": 16
+          "count": 18
         }
       ]
     },
     {
       "category": "futbol/primera-division",
-      "articles": 969,
+      "articles": 970,
       "files": [
         {
           "file": "futbol/primera-division/part-0001.json",
@@ -952,13 +952,13 @@
         },
         {
           "file": "futbol/primera-division/part-0010.json",
-          "count": 69
+          "count": 70
         }
       ]
     },
     {
       "category": "futbol/atletico",
-      "articles": 740,
+      "articles": 742,
       "files": [
         {
           "file": "futbol/atletico/part-0001.json",
@@ -990,13 +990,13 @@
         },
         {
           "file": "futbol/atletico/part-0008.json",
-          "count": 40
+          "count": 42
         }
       ]
     },
     {
       "category": "basketball/wnba",
-      "articles": 690,
+      "articles": 691,
       "files": [
         {
           "file": "basketball/wnba/part-0001.json",
@@ -1024,7 +1024,41 @@
         },
         {
           "file": "basketball/wnba/part-0007.json",
-          "count": 90
+          "count": 91
+        }
+      ]
+    },
+    {
+      "category": "futbol/futbol-femenino",
+      "articles": 672,
+      "files": [
+        {
+          "file": "futbol/futbol-femenino/part-0001.json",
+          "count": 100
+        },
+        {
+          "file": "futbol/futbol-femenino/part-0002.json",
+          "count": 100
+        },
+        {
+          "file": "futbol/futbol-femenino/part-0003.json",
+          "count": 100
+        },
+        {
+          "file": "futbol/futbol-femenino/part-0004.json",
+          "count": 100
+        },
+        {
+          "file": "futbol/futbol-femenino/part-0005.json",
+          "count": 100
+        },
+        {
+          "file": "futbol/futbol-femenino/part-0006.json",
+          "count": 100
+        },
+        {
+          "file": "futbol/futbol-femenino/part-0007.json",
+          "count": 72
         }
       ]
     },
@@ -1063,42 +1097,8 @@
       ]
     },
     {
-      "category": "futbol/futbol-femenino",
-      "articles": 670,
-      "files": [
-        {
-          "file": "futbol/futbol-femenino/part-0001.json",
-          "count": 100
-        },
-        {
-          "file": "futbol/futbol-femenino/part-0002.json",
-          "count": 100
-        },
-        {
-          "file": "futbol/futbol-femenino/part-0003.json",
-          "count": 100
-        },
-        {
-          "file": "futbol/futbol-femenino/part-0004.json",
-          "count": 100
-        },
-        {
-          "file": "futbol/futbol-femenino/part-0005.json",
-          "count": 100
-        },
-        {
-          "file": "futbol/futbol-femenino/part-0006.json",
-          "count": 100
-        },
-        {
-          "file": "futbol/futbol-femenino/part-0007.json",
-          "count": 70
-        }
-      ]
-    },
-    {
       "category": "basketball/nba",
-      "articles": 650,
+      "articles": 652,
       "files": [
         {
           "file": "basketball/nba/part-0001.json",
@@ -1126,13 +1126,13 @@
         },
         {
           "file": "basketball/nba/part-0007.json",
-          "count": 50
+          "count": 52
         }
       ]
     },
     {
       "category": "futbol/premier-league",
-      "articles": 628,
+      "articles": 629,
       "files": [
         {
           "file": "futbol/premier-league/part-0001.json",
@@ -1160,13 +1160,13 @@
         },
         {
           "file": "futbol/premier-league/part-0007.json",
-          "count": 28
+          "count": 29
         }
       ]
     },
     {
       "category": "baloncesto/nba",
-      "articles": 609,
+      "articles": 611,
       "files": [
         {
           "file": "baloncesto/nba/part-0001.json",
@@ -1194,13 +1194,13 @@
         },
         {
           "file": "baloncesto/nba/part-0007.json",
-          "count": 9
+          "count": 11
         }
       ]
     },
     {
       "category": "futbol/seleccion",
-      "articles": 607,
+      "articles": 608,
       "files": [
         {
           "file": "futbol/seleccion/part-0001.json",
@@ -1228,13 +1228,13 @@
         },
         {
           "file": "futbol/seleccion/part-0007.json",
-          "count": 7
+          "count": 8
         }
       ]
     },
     {
       "category": "lifestyle/celebrities",
-      "articles": 597,
+      "articles": 600,
       "files": [
         {
           "file": "lifestyle/celebrities/part-0001.json",
@@ -1258,13 +1258,13 @@
         },
         {
           "file": "lifestyle/celebrities/part-0006.json",
-          "count": 97
+          "count": 100
         }
       ]
     },
     {
       "category": "tiramillas/television",
-      "articles": 591,
+      "articles": 592,
       "files": [
         {
           "file": "tiramillas/television/part-0001.json",
@@ -1288,7 +1288,7 @@
         },
         {
           "file": "tiramillas/television/part-0006.json",
-          "count": 91
+          "count": 92
         }
       ]
     },
@@ -1384,7 +1384,7 @@
     },
     {
       "category": "tiramillas/ciencia",
-      "articles": 535,
+      "articles": 538,
       "files": [
         {
           "file": "tiramillas/ciencia/part-0001.json",
@@ -1408,13 +1408,13 @@
         },
         {
           "file": "tiramillas/ciencia/part-0006.json",
-          "count": 35
+          "count": 38
         }
       ]
     },
     {
       "category": "ciclismo",
-      "articles": 534,
+      "articles": 536,
       "files": [
         {
           "file": "ciclismo/part-0001.json",
@@ -1438,13 +1438,13 @@
         },
         {
           "file": "ciclismo/part-0006.json",
-          "count": 34
+          "count": 36
         }
       ]
     },
     {
       "category": "tenis",
-      "articles": 493,
+      "articles": 494,
       "files": [
         {
           "file": "tenis/part-0001.json",
@@ -1464,7 +1464,7 @@
         },
         {
           "file": "tenis/part-0005.json",
-          "count": 93
+          "count": 94
         }
       ]
     },
@@ -1496,7 +1496,7 @@
     },
     {
       "category": "tiramillas/cine",
-      "articles": 470,
+      "articles": 471,
       "files": [
         {
           "file": "tiramillas/cine/part-0001.json",
@@ -1516,13 +1516,13 @@
         },
         {
           "file": "tiramillas/cine/part-0005.json",
-          "count": 70
+          "count": 71
         }
       ]
     },
     {
       "category": "otros-deportes",
-      "articles": 467,
+      "articles": 468,
       "files": [
         {
           "file": "otros-deportes/part-0001.json",
@@ -1542,7 +1542,7 @@
         },
         {
           "file": "otros-deportes/part-0005.json",
-          "count": 67
+          "count": 68
         }
       ]
     },
@@ -1600,7 +1600,7 @@
     },
     {
       "category": "mx/trending",
-      "articles": 430,
+      "articles": 433,
       "files": [
         {
           "file": "mx/trending/part-0001.json",
@@ -1620,7 +1620,7 @@
         },
         {
           "file": "mx/trending/part-0005.json",
-          "count": 30
+          "count": 33
         }
       ]
     },
@@ -1673,6 +1673,28 @@
       ]
     },
     {
+      "category": "regalos-promociones",
+      "articles": 373,
+      "files": [
+        {
+          "file": "regalos-promociones/part-0001.json",
+          "count": 100
+        },
+        {
+          "file": "regalos-promociones/part-0002.json",
+          "count": 100
+        },
+        {
+          "file": "regalos-promociones/part-0003.json",
+          "count": 100
+        },
+        {
+          "file": "regalos-promociones/part-0004.json",
+          "count": 73
+        }
+      ]
+    },
+    {
       "category": "baloncesto/acb",
       "articles": 372,
       "files": [
@@ -1690,28 +1712,6 @@
         },
         {
           "file": "baloncesto/acb/part-0004.json",
-          "count": 72
-        }
-      ]
-    },
-    {
-      "category": "regalos-promociones",
-      "articles": 372,
-      "files": [
-        {
-          "file": "regalos-promociones/part-0001.json",
-          "count": 100
-        },
-        {
-          "file": "regalos-promociones/part-0002.json",
-          "count": 100
-        },
-        {
-          "file": "regalos-promociones/part-0003.json",
-          "count": 100
-        },
-        {
-          "file": "regalos-promociones/part-0004.json",
           "count": 72
         }
       ]
@@ -1740,7 +1740,7 @@
     },
     {
       "category": "combates-ufc",
-      "articles": 363,
+      "articles": 365,
       "files": [
         {
           "file": "combates-ufc/part-0001.json",
@@ -1756,7 +1756,7 @@
         },
         {
           "file": "combates-ufc/part-0004.json",
-          "count": 63
+          "count": 65
         }
       ]
     },
@@ -1828,7 +1828,7 @@
     },
     {
       "category": "ncaa/en",
-      "articles": 348,
+      "articles": 349,
       "files": [
         {
           "file": "ncaa/en/part-0001.json",
@@ -1844,7 +1844,7 @@
         },
         {
           "file": "ncaa/en/part-0004.json",
-          "count": 48
+          "count": 49
         }
       ]
     },
@@ -1894,7 +1894,7 @@
     },
     {
       "category": "futbol/sevilla",
-      "articles": 320,
+      "articles": 321,
       "files": [
         {
           "file": "futbol/sevilla/part-0001.json",
@@ -1910,7 +1910,7 @@
         },
         {
           "file": "futbol/sevilla/part-0004.json",
-          "count": 20
+          "count": 21
         }
       ]
     },
@@ -1937,6 +1937,28 @@
       ]
     },
     {
+      "category": "coches-y-motos/coches",
+      "articles": 315,
+      "files": [
+        {
+          "file": "coches-y-motos/coches/part-0001.json",
+          "count": 100
+        },
+        {
+          "file": "coches-y-motos/coches/part-0002.json",
+          "count": 100
+        },
+        {
+          "file": "coches-y-motos/coches/part-0003.json",
+          "count": 100
+        },
+        {
+          "file": "coches-y-motos/coches/part-0004.json",
+          "count": 15
+        }
+      ]
+    },
+    {
       "category": "futbol/celta",
       "articles": 315,
       "files": [
@@ -1955,28 +1977,6 @@
         {
           "file": "futbol/celta/part-0004.json",
           "count": 15
-        }
-      ]
-    },
-    {
-      "category": "coches-y-motos/coches",
-      "articles": 314,
-      "files": [
-        {
-          "file": "coches-y-motos/coches/part-0001.json",
-          "count": 100
-        },
-        {
-          "file": "coches-y-motos/coches/part-0002.json",
-          "count": 100
-        },
-        {
-          "file": "coches-y-motos/coches/part-0003.json",
-          "count": 100
-        },
-        {
-          "file": "coches-y-motos/coches/part-0004.json",
-          "count": 14
         }
       ]
     },
@@ -2161,6 +2161,24 @@
       ]
     },
     {
+      "category": "nfl/en",
+      "articles": 241,
+      "files": [
+        {
+          "file": "nfl/en/part-0001.json",
+          "count": 100
+        },
+        {
+          "file": "nfl/en/part-0002.json",
+          "count": 100
+        },
+        {
+          "file": "nfl/en/part-0003.json",
+          "count": 41
+        }
+      ]
+    },
+    {
       "category": "futbol/futbol-sala",
       "articles": 240,
       "files": [
@@ -2192,24 +2210,6 @@
         },
         {
           "file": "mx/boxeo/part-0003.json",
-          "count": 40
-        }
-      ]
-    },
-    {
-      "category": "nfl/en",
-      "articles": 240,
-      "files": [
-        {
-          "file": "nfl/en/part-0001.json",
-          "count": 100
-        },
-        {
-          "file": "nfl/en/part-0002.json",
-          "count": 100
-        },
-        {
-          "file": "nfl/en/part-0003.json",
           "count": 40
         }
       ]
@@ -2323,6 +2323,24 @@
       ]
     },
     {
+      "category": "atletismo",
+      "articles": 207,
+      "files": [
+        {
+          "file": "atletismo/part-0001.json",
+          "count": 100
+        },
+        {
+          "file": "atletismo/part-0002.json",
+          "count": 100
+        },
+        {
+          "file": "atletismo/part-0003.json",
+          "count": 7
+        }
+      ]
+    },
+    {
       "category": "futbol/bundesliga",
       "articles": 207,
       "files": [
@@ -2337,24 +2355,6 @@
         {
           "file": "futbol/bundesliga/part-0003.json",
           "count": 7
-        }
-      ]
-    },
-    {
-      "category": "atletismo",
-      "articles": 206,
-      "files": [
-        {
-          "file": "atletismo/part-0001.json",
-          "count": 100
-        },
-        {
-          "file": "atletismo/part-0002.json",
-          "count": 100
-        },
-        {
-          "file": "atletismo/part-0003.json",
-          "count": 6
         }
       ]
     },
@@ -2416,7 +2416,7 @@
     },
     {
       "category": "lifestyle/world-news",
-      "articles": 167,
+      "articles": 168,
       "files": [
         {
           "file": "lifestyle/world-news/part-0001.json",
@@ -2424,7 +2424,7 @@
         },
         {
           "file": "lifestyle/world-news/part-0002.json",
-          "count": 67
+          "count": 68
         }
       ]
     },
@@ -2458,7 +2458,7 @@
     },
     {
       "category": "futbol/liga-francesa",
-      "articles": 152,
+      "articles": 153,
       "files": [
         {
           "file": "futbol/liga-francesa/part-0001.json",
@@ -2466,7 +2466,7 @@
         },
         {
           "file": "futbol/liga-francesa/part-0002.json",
-          "count": 52
+          "count": 53
         }
       ]
     },
@@ -2481,6 +2481,20 @@
         {
           "file": "futbol/laliga-ea-sports/part-0002.json",
           "count": 44
+        }
+      ]
+    },
+    {
+      "category": "boxeo",
+      "articles": 141,
+      "files": [
+        {
+          "file": "boxeo/part-0001.json",
+          "count": 100
+        },
+        {
+          "file": "boxeo/part-0002.json",
+          "count": 41
         }
       ]
     },
@@ -2509,20 +2523,6 @@
         {
           "file": "tiramillas/series/part-0002.json",
           "count": 41
-        }
-      ]
-    },
-    {
-      "category": "boxeo",
-      "articles": 140,
-      "files": [
-        {
-          "file": "boxeo/part-0001.json",
-          "count": 100
-        },
-        {
-          "file": "boxeo/part-0002.json",
-          "count": 40
         }
       ]
     },
@@ -2948,11 +2948,11 @@
     },
     {
       "category": "futbol/liga-portuguesa",
-      "articles": 90,
+      "articles": 91,
       "files": [
         {
           "file": "futbol/liga-portuguesa/part-0001.json",
-          "count": 90
+          "count": 91
         }
       ]
     },
@@ -3067,6 +3067,16 @@
       ]
     },
     {
+      "category": "lifestyle/en",
+      "articles": 83,
+      "files": [
+        {
+          "file": "lifestyle/en/part-0001.json",
+          "count": 83
+        }
+      ]
+    },
+    {
       "category": "motor/mas-motor",
       "articles": 81,
       "files": [
@@ -3087,6 +3097,16 @@
       ]
     },
     {
+      "category": "bienestar/psicologia-sexo",
+      "articles": 80,
+      "files": [
+        {
+          "file": "bienestar/psicologia-sexo/part-0001.json",
+          "count": 80
+        }
+      ]
+    },
+    {
       "category": "coches-y-motos",
       "articles": 80,
       "files": [
@@ -3102,16 +3122,6 @@
       "files": [
         {
           "file": "futbol/argentina/part-0001.json",
-          "count": 80
-        }
-      ]
-    },
-    {
-      "category": "lifestyle/en",
-      "articles": 80,
-      "files": [
-        {
-          "file": "lifestyle/en/part-0001.json",
           "count": 80
         }
       ]
@@ -3167,11 +3177,11 @@
       ]
     },
     {
-      "category": "bienestar/psicologia-sexo",
+      "category": "deportes-aventura",
       "articles": 77,
       "files": [
         {
-          "file": "bienestar/psicologia-sexo/part-0001.json",
+          "file": "deportes-aventura/part-0001.json",
           "count": 77
         }
       ]
@@ -3183,16 +3193,6 @@
         {
           "file": "golf/dp-world-tour/part-0001.json",
           "count": 77
-        }
-      ]
-    },
-    {
-      "category": "deportes-aventura",
-      "articles": 76,
-      "files": [
-        {
-          "file": "deportes-aventura/part-0001.json",
-          "count": 76
         }
       ]
     },
@@ -3318,11 +3318,11 @@
     },
     {
       "category": "futbol/cadiz",
-      "articles": 68,
+      "articles": 69,
       "files": [
         {
           "file": "futbol/cadiz/part-0001.json",
-          "count": 68
+          "count": 69
         }
       ]
     },
@@ -3352,6 +3352,16 @@
       "files": [
         {
           "file": "coches-y-motos/consejos/part-0001.json",
+          "count": 66
+        }
+      ]
+    },
+    {
+      "category": "natacion/mundial",
+      "articles": 66,
+      "files": [
+        {
+          "file": "natacion/mundial/part-0001.json",
           "count": 66
         }
       ]
@@ -3397,16 +3407,6 @@
       ]
     },
     {
-      "category": "natacion/mundial",
-      "articles": 64,
-      "files": [
-        {
-          "file": "natacion/mundial/part-0001.json",
-          "count": 64
-        }
-      ]
-    },
-    {
       "category": "nfl/indianapolis-colts",
       "articles": 63,
       "files": [
@@ -3447,6 +3447,16 @@
       ]
     },
     {
+      "category": "bienestar/alimentacion",
+      "articles": 61,
+      "files": [
+        {
+          "file": "bienestar/alimentacion/part-0001.json",
+          "count": 61
+        }
+      ]
+    },
+    {
       "category": "action/surf",
       "articles": 60,
       "files": [
@@ -3462,16 +3472,6 @@
       "files": [
         {
           "file": "ajedrez/part-0001.json",
-          "count": 60
-        }
-      ]
-    },
-    {
-      "category": "bienestar/alimentacion",
-      "articles": 60,
-      "files": [
-        {
-          "file": "bienestar/alimentacion/part-0001.json",
           "count": 60
         }
       ]
@@ -3567,6 +3567,16 @@
       ]
     },
     {
+      "category": "action/skate",
+      "articles": 54,
+      "files": [
+        {
+          "file": "action/skate/part-0001.json",
+          "count": 54
+        }
+      ]
+    },
+    {
       "category": "atletismo/europeo",
       "articles": 54,
       "files": [
@@ -3593,16 +3603,6 @@
         {
           "file": "toros/part-0001.json",
           "count": 54
-        }
-      ]
-    },
-    {
-      "category": "action/skate",
-      "articles": 53,
-      "files": [
-        {
-          "file": "action/skate/part-0001.json",
-          "count": 53
         }
       ]
     },
@@ -4347,22 +4347,22 @@
       ]
     },
     {
+      "category": "action/snowboard",
+      "articles": 36,
+      "files": [
+        {
+          "file": "action/snowboard/part-0001.json",
+          "count": 36
+        }
+      ]
+    },
+    {
       "category": "futbol/uefa-nations-league",
       "articles": 36,
       "files": [
         {
           "file": "futbol/uefa-nations-league/part-0001.json",
           "count": 36
-        }
-      ]
-    },
-    {
-      "category": "action/snowboard",
-      "articles": 35,
-      "files": [
-        {
-          "file": "action/snowboard/part-0001.json",
-          "count": 35
         }
       ]
     },
@@ -4413,6 +4413,16 @@
         {
           "file": "loteria/euromillones/part-0001.json",
           "count": 33
+        }
+      ]
+    },
+    {
+      "category": "bienestar/fitness",
+      "articles": 31,
+      "files": [
+        {
+          "file": "bienestar/fitness/part-0001.json",
+          "count": 31
         }
       ]
     },
@@ -4497,21 +4507,21 @@
       ]
     },
     {
-      "category": "bienestar/fitness",
-      "articles": 29,
-      "files": [
-        {
-          "file": "bienestar/fitness/part-0001.json",
-          "count": 29
-        }
-      ]
-    },
-    {
       "category": "futbol/copa-del-rey",
       "articles": 29,
       "files": [
         {
           "file": "futbol/copa-del-rey/part-0001.json",
+          "count": 29
+        }
+      ]
+    },
+    {
+      "category": "futbol/opinion",
+      "articles": 29,
+      "files": [
+        {
+          "file": "futbol/opinion/part-0001.json",
           "count": 29
         }
       ]
@@ -4562,16 +4572,6 @@
       "files": [
         {
           "file": "futbol/cd-eldense/part-0001.json",
-          "count": 28
-        }
-      ]
-    },
-    {
-      "category": "futbol/opinion",
-      "articles": 28,
-      "files": [
-        {
-          "file": "futbol/opinion/part-0001.json",
           "count": 28
         }
       ]
@@ -5507,6 +5507,16 @@
       ]
     },
     {
+      "category": "especiales/calendario-adviento",
+      "articles": 6,
+      "files": [
+        {
+          "file": "especiales/calendario-adviento/part-0001.json",
+          "count": 6
+        }
+      ]
+    },
+    {
       "category": "futbol/cantera",
       "articles": 6,
       "files": [
@@ -5602,16 +5612,6 @@
       "files": [
         {
           "file": "deportes-invierno/album/part-0001.json",
-          "count": 5
-        }
-      ]
-    },
-    {
-      "category": "especiales/calendario-adviento",
-      "articles": 5,
-      "files": [
-        {
-          "file": "especiales/calendario-adviento/part-0001.json",
           "count": 5
         }
       ]
