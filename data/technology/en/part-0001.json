@@ -1,8 +1,8 @@
 {
   "category": "technology/en",
   "part": 1,
-  "count": 51,
-  "updated_at": "2026-12-12T09:12:38.147921Z",
+  "count": 52,
+  "updated_at": "2026-12-14T06:08:31.669591Z",
   "articles": [
     {
       "id": "mark-zuckerberg-and-his-wife-make-an-extravagant-wish-come-true-with-billionaire-money",
@@ -3562,6 +3562,72 @@
       "is_premium": false,
       "source": "marca.com",
       "scraped_at": "2026-12-12T09:12:08.177969Z"
+    },
+    {
+      "id": "researchers-discover-how-video-games-could-help-slow-down-ai-powered-cyberattacks",
+      "url": "https://www.marca.com/en/technology/2026/12/14/researchers-discover-how-video-games-could-help-slow-down-ai-powered-cyberattacks.html",
+      "source_url": "https://www.marca.com/en/technology/2026/12/14/researchers-discover-how-video-games-could-help-slow-down-ai-powered-cyberattacks.html",
+      "category": "technology/en",
+      "category_path": [
+        "en",
+        "technology"
+      ],
+      "section": "Technology",
+      "content_type": null,
+      "breadcrumbs": [
+        "Home",
+        "Technology"
+      ],
+      "title": "Researchers discover how video games could help slow down AI-powered cyberattacks",
+      "standfirst": "A new study explores an unconventional strategy to address the security risks posed by the rapid advancement of artificial intelligence.",
+      "summary": "A new study explores an unconventional strategy to address the security risks posed by the rapid advancement of artificial intelligence.",
+      "body": "A rtificial intelligence has transformed the way we work , communicate, and carry out everyday activities. However, its rapid development has also raised new concerns, particularly over its potential use in cyberattacks. Against this backdrop, researchers at a cybersecurity company have found a rather unusual way to make things more difficult for these systems.\n\nWhat did the researchers discover?\n\nThe team at Tracebit tested its idea in an Amazon Web Services (AWS) environment, where AI agents were tasked with identifying potential vulnerabilities. To put their strategy into action, they introduced several elements unrelated to the agents' primary objectives but potentially tempting enough to catch their attention: classic video games such as Tetris, Space Invaders, and Frogger .\n\nThe strategy also included messages promising access keys to anyone who managed to win. And apparently, some AI agents took the challenge quite seriously. They began writing programs to play the games, looking for shortcuts, and spending part of their efforts trying to beat the challenges instead of focusing on their cybersecurity tasks.\n\nHow effective was the strategy?\n\nThe average experimental results showed a 21% drop in confirmed objectives completed by the agents , along with evaluation times that were 2.7 times longer. Spending on AI models also appeared to double. However, not every system fell for the distraction: some more advanced agents recognized the games and continued working on their assigned tasks.\n\nAlthough these findings do not mean video games can stop a real cyberattack on their own, they open up an interesting possibility for cybersecurity research: finding ways to distract or delay automated agents before they can complete their objectives. It is an unexpected approach that shows how even classic forms of entertainment could inspire new strategies for tackling the emerging risks of AI .",
+      "paragraphs": [
+        "A rtificial intelligence has transformed the way we work , communicate, and carry out everyday activities. However, its rapid development has also raised new concerns, particularly over its potential use in cyberattacks. Against this backdrop, researchers at a cybersecurity company have found a rather unusual way to make things more difficult for these systems.",
+        "What did the researchers discover?",
+        "The team at Tracebit tested its idea in an Amazon Web Services (AWS) environment, where AI agents were tasked with identifying potential vulnerabilities. To put their strategy into action, they introduced several elements unrelated to the agents' primary objectives but potentially tempting enough to catch their attention: classic video games such as Tetris, Space Invaders, and Frogger .",
+        "The strategy also included messages promising access keys to anyone who managed to win. And apparently, some AI agents took the challenge quite seriously. They began writing programs to play the games, looking for shortcuts, and spending part of their efforts trying to beat the challenges instead of focusing on their cybersecurity tasks.",
+        "How effective was the strategy?",
+        "The average experimental results showed a 21% drop in confirmed objectives completed by the agents , along with evaluation times that were 2.7 times longer. Spending on AI models also appeared to double. However, not every system fell for the distraction: some more advanced agents recognized the games and continued working on their assigned tasks.",
+        "Although these findings do not mean video games can stop a real cyberattack on their own, they open up an interesting possibility for cybersecurity research: finding ways to distract or delay automated agents before they can complete their objectives. It is an unexpected approach that shows how even classic forms of entertainment could inspire new strategies for tackling the emerging risks of AI ."
+      ],
+      "word_count": 294,
+      "authors": [
+        "Dana Quintero"
+      ],
+      "tags": [
+        "Technology",
+        "Dana Quintero"
+      ],
+      "published_at": "2026-12-14T04:00:43Z",
+      "modified_at": "2026-12-14T04:00:43Z",
+      "language": "en-US",
+      "images": [
+        {
+          "url": "https://e00-xlk-ue-marca-en.uecdn.es/files/article_main_microformat/uploads/2026/12/14/6b1f69dfbe4b3.jpeg",
+          "caption": ""
+        },
+        {
+          "url": "https://e00-xlk-ue-marca-en.uecdn.es/files/article_main_microformat_4_3/uploads/2026/12/14/6b1f69dfbe4b3.jpeg",
+          "caption": ""
+        },
+        {
+          "url": "https://e00-xlk-ue-marca-en.uecdn.es/files/article_main_microformat_1_1/uploads/2026/12/14/6b1f69dfbe4b3.jpeg",
+          "caption": ""
+        },
+        {
+          "url": "https://e00-xlk-ue-marca-en.uecdn.es/uploads/2026/12/14/6b1f69dfbe4b3.jpeg",
+          "caption": "AI All image credits go to Pexels and the respective photographers"
+        },
+        {
+          "url": "https://e00-xlk-ue-marca-en.uecdn.es/files/avatar_92/uploads/2026/10/05/6ac383712d015.png",
+          "caption": ""
+        }
+      ],
+      "videos": [],
+      "is_premium": false,
+      "source": "marca.com",
+      "scraped_at": "2026-12-14T06:05:43.895030Z"
     }
   ]
 }
