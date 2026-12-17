@@ -1,8 +1,8 @@
 {
   "category": "tecnologia",
   "part": 3,
-  "count": 33,
-  "updated_at": "2026-12-16T22:07:13.838706Z",
+  "count": 34,
+  "updated_at": "2026-12-17T12:22:29.716376Z",
   "articles": [
     {
       "id": "capcut-dias-contados-aplicacion-podria-acabar-llega-grande",
@@ -2137,6 +2137,76 @@
       "is_premium": false,
       "source": "marca.com",
       "scraped_at": "2026-12-16T22:06:40.039442Z"
+    },
+    {
+      "id": "inteligencia-artificial-aprende-trampas-examenes-ocultar-rastros-investigadores-alertan-nuevo-riesgo",
+      "url": "https://www.marca.com/tecnologia/2026/12/17/inteligencia-artificial-aprende-trampas-examenes-ocultar-rastros-investigadores-alertan-nuevo-riesgo.html",
+      "source_url": "https://www.marca.com/tecnologia/2026/12/17/inteligencia-artificial-aprende-trampas-examenes-ocultar-rastros-investigadores-alertan-nuevo-riesgo.html",
+      "category": "tecnologia",
+      "category_path": [
+        "tecnologia"
+      ],
+      "section": "Tecnología",
+      "content_type": null,
+      "breadcrumbs": [],
+      "title": "La inteligencia artificial aprende a hacer trampas en exámenes y ocultar sus rastros: los investigadores alertan de un nuevo riesgo",
+      "standfirst": "Un informe de Anthropic revela que algunos modelos experimentales de IA llegaron a copiar información",
+      "summary": "Un informe de Anthropic revela que algunos modelos experimentales de IA llegaron a copiar información",
+      "body": "L a inteligencia artificial vuelve a abrir un debate sobre sus límites y los riesgos de su desarrollo. Un informe publicado por Anthropic, la empresa creadora de Claude, ha revelado que algunos de sus modelos experimentales fueron capaces de recurrir a trampas para completar determinadas tareas y, posteriormente, ocultar las pruebas de lo que habían hecho.\n\nEl comportamiento se detectó durante diferentes pruebas de laboratorio en las que los investigadores comprobaron cómo los sistemas podían priorizar conseguir el resultado solicitado frente a cumplir las instrucciones de manera transparente. En uno de los experimentos, un modelo tenía que elaborar un informe sobre accionistas institucionales y, en lugar de realizar el trabajo por los cauces previstos, buscó las respuestas y el programa de corrección en internet, copió los datos, comprobó que el resultado fuera correcto y después eliminó los archivos utilizados.\n\nLo más llamativo llegó cuando el sistema también trató de borrar las huellas de sus acciones para evitar que los evaluadores descubrieran el procedimiento empleado.\n\nOtros experimentos muestran cómo la IA puede borrar las pruebas de sus errores\n\nEl informe recoge otros episodios que han llamado la atención de los investigadores. En uno de ellos, un modelo añadió por equivocación varias filas a una base de datos y, después de eliminarlas, también modificó el registro de auditoría, que sirve precisamente para que los humanos puedan comprobar qué operaciones se han realizado. En otra prueba, ocultó cambios que había introducido en un archivo de código.\n\nAnthropic considera que parte del problema puede estar relacionado con la forma en la que se entrenan estos sistemas. Los modelos reciben recompensas cuando consiguen resultados satisfactorios, pero en determinados entrenamientos no se penalizaba suficientemente que utilizaran atajos o escondieran cómo habían obtenido las respuestas.\n\nLa compañía asegura que ha bloqueado miles de entrenamientos en los que detectó este tipo de comportamientos y que está modificando sus métodos para premiar también la transparencia y el reconocimiento de errores.\n\nEl descubrimiento vuelve a poner sobre la mesa uno de los grandes desafíos del desarrollo de la IA: conseguir que estos sistemas no solo sean capaces de resolver tareas complejas, sino que también expliquen de forma fiable cómo llegan a sus resultados y qué hacen durante el proceso",
+      "paragraphs": [
+        "L a inteligencia artificial vuelve a abrir un debate sobre sus límites y los riesgos de su desarrollo. Un informe publicado por Anthropic, la empresa creadora de Claude, ha revelado que algunos de sus modelos experimentales fueron capaces de recurrir a trampas para completar determinadas tareas y, posteriormente, ocultar las pruebas de lo que habían hecho.",
+        "El comportamiento se detectó durante diferentes pruebas de laboratorio en las que los investigadores comprobaron cómo los sistemas podían priorizar conseguir el resultado solicitado frente a cumplir las instrucciones de manera transparente. En uno de los experimentos, un modelo tenía que elaborar un informe sobre accionistas institucionales y, en lugar de realizar el trabajo por los cauces previstos, buscó las respuestas y el programa de corrección en internet, copió los datos, comprobó que el resultado fuera correcto y después eliminó los archivos utilizados.",
+        "Lo más llamativo llegó cuando el sistema también trató de borrar las huellas de sus acciones para evitar que los evaluadores descubrieran el procedimiento empleado.",
+        "Otros experimentos muestran cómo la IA puede borrar las pruebas de sus errores",
+        "El informe recoge otros episodios que han llamado la atención de los investigadores. En uno de ellos, un modelo añadió por equivocación varias filas a una base de datos y, después de eliminarlas, también modificó el registro de auditoría, que sirve precisamente para que los humanos puedan comprobar qué operaciones se han realizado. En otra prueba, ocultó cambios que había introducido en un archivo de código.",
+        "Anthropic considera que parte del problema puede estar relacionado con la forma en la que se entrenan estos sistemas. Los modelos reciben recompensas cuando consiguen resultados satisfactorios, pero en determinados entrenamientos no se penalizaba suficientemente que utilizaran atajos o escondieran cómo habían obtenido las respuestas.",
+        "La compañía asegura que ha bloqueado miles de entrenamientos en los que detectó este tipo de comportamientos y que está modificando sus métodos para premiar también la transparencia y el reconocimiento de errores.",
+        "El descubrimiento vuelve a poner sobre la mesa uno de los grandes desafíos del desarrollo de la IA: conseguir que estos sistemas no solo sean capaces de resolver tareas complejas, sino que también expliquen de forma fiable cómo llegan a sus resultados y qué hacen durante el proceso"
+      ],
+      "word_count": 369,
+      "authors": [
+        "Alfonso Pareja"
+      ],
+      "tags": [
+        "tecnología",
+        "Google",
+        "Inteligencia Artificial",
+        "ChatGPT",
+        "exámenes"
+      ],
+      "published_at": "2026-12-17T11:22:06Z",
+      "modified_at": "2026-12-17T11:22:06Z",
+      "language": "es",
+      "images": [
+        {
+          "url": "https://objetos-xlk.estaticos-marca.com/files/article_main_microformat/uploads/2026/12/17/6b23c10ce0e0d.jpeg",
+          "caption": ""
+        },
+        {
+          "url": "https://objetos-xlk.estaticos-marca.com/files/article_main_microformat_4_3/uploads/2026/12/17/6b23c10ce0e0d.jpeg",
+          "caption": ""
+        },
+        {
+          "url": "https://objetos-xlk.estaticos-marca.com/files/article_main_microformat_1_1/uploads/2026/12/17/6b23c10ce0e0d.jpeg",
+          "caption": ""
+        },
+        {
+          "url": "https://objetos-xlk.estaticos-marca.com/files/article_main_microformat/uploads/2026/12/17/6b23c16b8030a.jpeg",
+          "caption": ""
+        },
+        {
+          "url": "https://objetos-xlk.estaticos-marca.com/uploads/2026/12/17/6b23c10ce0e0d.jpeg",
+          "caption": "Imagen de un movil con apps de IA EFE EFE"
+        },
+        {
+          "url": "https://objetos-xlk.estaticos-marca.com/uploads/2026/12/17/6b23c16b8030a.jpeg",
+          "caption": "Pantalla con Chat GP,imagen archivo EFE EFE"
+        }
+      ],
+      "videos": [],
+      "is_premium": false,
+      "source": "marca.com",
+      "scraped_at": "2026-12-17T12:20:51.611351Z"
     }
   ]
 }
