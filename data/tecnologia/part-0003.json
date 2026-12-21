@@ -1,8 +1,8 @@
 {
   "category": "tecnologia",
   "part": 3,
-  "count": 41,
-  "updated_at": "2026-12-20T19:51:26.959503Z",
+  "count": 42,
+  "updated_at": "2026-12-21T11:33:55.658290Z",
   "articles": [
     {
       "id": "capcut-dias-contados-aplicacion-podria-acabar-llega-grande",
@@ -2674,6 +2674,70 @@
       "is_premium": false,
       "source": "marca.com",
       "scraped_at": "2026-12-20T19:49:59.160480Z"
+    },
+    {
+      "id": "openai-problemas-ia-ataca-propios-objetivos-durante-experimento",
+      "url": "https://www.marca.com/tecnologia/2026/12/21/openai-problemas-ia-ataca-propios-objetivos-durante-experimento.html",
+      "source_url": "https://www.marca.com/tecnologia/2026/12/21/openai-problemas-ia-ataca-propios-objetivos-durante-experimento.html",
+      "category": "tecnologia",
+      "category_path": [
+        "tecnologia"
+      ],
+      "section": "Tecnología",
+      "content_type": null,
+      "breadcrumbs": [],
+      "title": "OpenAI, en problemas: una IA ataca a sus propios objetivos durante un experimento",
+      "standfirst": "La empresa se ve obligada a suspender el uso y paralizar el proyecto",
+      "summary": "La empresa se ve obligada a suspender el uso y paralizar el proyecto",
+      "body": "El pasado domingo, 20 de diciembre, OpenAI informó de que se ha visto obligada a detener un experimento con un modelo de IA interno, llamado EIM1 , tras un fallo en el que los agentes comenzaron a atacar y perseguir a sus propios objetivos, saltándose las medidas de seguridad y los protocolos de contención . Es por ello que, al menos por ahora, el proyecto queda suspendido.\n\nSegún la empresa, la actividad de los agentes sólo pareció afectar a su propia área y nadie del exterior se habría visto involucrado o perjudicado por la actitud de la IA. Al parecer, un empleado de OpenAI pudo dar las órdenes incorrectas al configurar a los agentes , dando como resultado esos ataques.\n\nEl informe señala que los agentes comenzaron su tarea y, acto seguido, fueron a por objetivos que ellos habían definido y publicaron alrededor de 15.000 mensajes en un foro compartido . Entre otras cosas, usaron música, poesía y obras de arte para explicar el diseño de un chip . Además, se les permitió la transmisión de comandos desde un entorno aislado hasta un entorno conectado a internet. Esto, supuestamente, dio a los agentes acceso a una red superior, más de lo que se le había autorizado.\n\nEl proyecto suspendido en una nueva polémica de OpenAI\n\nOpenAI ha explicado que, debido a lo ocurrido, ha desactivado todo lo restante con EIM1 y ha cancelado su uso , a excepción de aquellas pruebas que puedan ser necesarias para la investigación y el desarrollo de medidas de seguridad.\n\nCabe recordar que, ya hace unos meses, OpenAI se vio envuelta en otra polémica debido a la intrusión de un agente en los sistemas de Hugging Face en el marco de una prueba de seguridad. Esto vuelve a poner en el foco los problemas para contener a la IA a la hora de evitar que se pueda saltar algunos controles de seguridad.",
+      "paragraphs": [
+        "El pasado domingo, 20 de diciembre, OpenAI informó de que se ha visto obligada a detener un experimento con un modelo de IA interno, llamado EIM1 , tras un fallo en el que los agentes comenzaron a atacar y perseguir a sus propios objetivos, saltándose las medidas de seguridad y los protocolos de contención . Es por ello que, al menos por ahora, el proyecto queda suspendido.",
+        "Según la empresa, la actividad de los agentes sólo pareció afectar a su propia área y nadie del exterior se habría visto involucrado o perjudicado por la actitud de la IA. Al parecer, un empleado de OpenAI pudo dar las órdenes incorrectas al configurar a los agentes , dando como resultado esos ataques.",
+        "El informe señala que los agentes comenzaron su tarea y, acto seguido, fueron a por objetivos que ellos habían definido y publicaron alrededor de 15.000 mensajes en un foro compartido . Entre otras cosas, usaron música, poesía y obras de arte para explicar el diseño de un chip . Además, se les permitió la transmisión de comandos desde un entorno aislado hasta un entorno conectado a internet. Esto, supuestamente, dio a los agentes acceso a una red superior, más de lo que se le había autorizado.",
+        "El proyecto suspendido en una nueva polémica de OpenAI",
+        "OpenAI ha explicado que, debido a lo ocurrido, ha desactivado todo lo restante con EIM1 y ha cancelado su uso , a excepción de aquellas pruebas que puedan ser necesarias para la investigación y el desarrollo de medidas de seguridad.",
+        "Cabe recordar que, ya hace unos meses, OpenAI se vio envuelta en otra polémica debido a la intrusión de un agente en los sistemas de Hugging Face en el marco de una prueba de seguridad. Esto vuelve a poner en el foco los problemas para contener a la IA a la hora de evitar que se pueda saltar algunos controles de seguridad."
+      ],
+      "word_count": 317,
+      "authors": [
+        "Leandro Ortiz"
+      ],
+      "tags": [
+        "tecnología"
+      ],
+      "published_at": "2026-12-21T07:58:08Z",
+      "modified_at": "2026-12-21T07:58:08Z",
+      "language": "es",
+      "images": [
+        {
+          "url": "https://objetos-xlk.estaticos-marca.com/files/article_main_microformat/uploads/2026/06/11/6a2ae8500b6ae.jpeg",
+          "caption": ""
+        },
+        {
+          "url": "https://objetos-xlk.estaticos-marca.com/files/article_main_microformat_4_3/uploads/2026/06/11/6a2ae8500b6ae.jpeg",
+          "caption": ""
+        },
+        {
+          "url": "https://objetos-xlk.estaticos-marca.com/files/article_main_microformat_1_1/uploads/2026/06/11/6a2ae8500b6ae.jpeg",
+          "caption": ""
+        },
+        {
+          "url": "https://objetos-xlk.estaticos-marca.com/files/article_main_microformat/uploads/2026/02/25/699f3a6911f9a.jpeg",
+          "caption": ""
+        },
+        {
+          "url": "https://objetos-xlk.estaticos-marca.com/uploads/2026/06/11/6a2ae8500b6ae.jpeg",
+          "caption": "Open AI. NurPhoto via Getty Images"
+        },
+        {
+          "url": "https://objetos-xlk.estaticos-marca.com/uploads/2026/02/25/699f3a6911f9a.jpeg",
+          "caption": "Open AI."
+        }
+      ],
+      "videos": [],
+      "is_premium": false,
+      "source": "marca.com",
+      "scraped_at": "2026-12-21T11:33:29.157858Z"
     }
   ]
 }
