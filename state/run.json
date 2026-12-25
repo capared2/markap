@@ -1,35 +1,32 @@
 {
-  "updated_at": "2026-12-24T23:58:55.503992Z",
-  "seen": 69469,
+  "updated_at": "2026-12-25T04:30:06.802248Z",
+  "seen": 69480,
   "pending": 0,
   "failed": 722,
-  "empty": 5174,
-  "abandoned": 3187,
+  "empty": 5177,
+  "abandoned": 3188,
   "last_run": {
     "mode": "incremental",
     "discovered": 11860,
-    "queued": 25,
-    "fetched": 25,
-    "saved": 16,
+    "queued": 15,
+    "fetched": 15,
+    "saved": 11,
     "skipped_old": 0,
-    "skipped_empty": 8,
+    "skipped_empty": 3,
     "failed": 1,
     "categories": {
-      "mx/futbol": 4,
-      "nfl/dallas-cowboys": 1,
-      "mx/boxeo": 2,
-      "mx/actualidad": 3,
-      "football/en": 1,
-      "otros-deportes": 1,
-      "basketball/wnba": 1,
-      "tiramillas/sociedad": 1,
-      "especiales/calendario-adviento": 1,
-      "mx/trending": 1
+      "lifestyle/tv-shows": 1,
+      "mx/futbol": 3,
+      "nfl/cleveland-browns": 1,
+      "mx/trending": 1,
+      "boxing/en": 2,
+      "nfl/kansas-city-chiefs": 1,
+      "mx/actualidad": 2
     },
     "seo": {
-      "generated_at": "2026-12-24T23:58:55.464312Z",
+      "generated_at": "2026-12-25T04:30:06.734780Z",
       "site_url": "https://jomperr.com",
-      "total_urls": 69344,
+      "total_urls": 69355,
       "sitemaps": [
         "sitemap-secciones.xml",
         "sitemap-news.xml",
@@ -37,13 +34,13 @@
         "sitemap-noticias-0002.xml",
         "sitemap-noticias-0003.xml"
       ],
-      "news_urls": 636
+      "news_urls": 615
     },
-    "total_articles": 68798,
+    "total_articles": 68809,
     "total_categories": 521,
-    "duration_seconds": 319.0,
+    "duration_seconds": 215.7,
     "http": {
-      "requests": 363,
+      "requests": 353,
       "errors": 7,
       "blocked": 0
     }

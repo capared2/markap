@@ -1,12 +1,12 @@
 {
   "source": "marca.com",
-  "generated_at": "2026-12-24T23:58:55.284279Z",
-  "total_articles": 68798,
+  "generated_at": "2026-12-25T04:30:06.520072Z",
+  "total_articles": 68809,
   "total_categories": 521,
   "categories": [
     {
       "category": "mx/futbol",
-      "articles": 5790,
+      "articles": 5793,
       "files": [
         {
           "file": "mx/futbol/part-0001.json",
@@ -238,7 +238,7 @@
         },
         {
           "file": "mx/futbol/part-0058.json",
-          "count": 90
+          "count": 93
         }
       ]
     },
@@ -780,7 +780,7 @@
     },
     {
       "category": "mx/actualidad",
-      "articles": 1465,
+      "articles": 1467,
       "files": [
         {
           "file": "mx/actualidad/part-0001.json",
@@ -840,7 +840,7 @@
         },
         {
           "file": "mx/actualidad/part-0015.json",
-          "count": 65
+          "count": 67
         }
       ]
     },
@@ -1150,7 +1150,7 @@
     },
     {
       "category": "nfl/kansas-city-chiefs",
-      "articles": 848,
+      "articles": 849,
       "files": [
         {
           "file": "nfl/kansas-city-chiefs/part-0001.json",
@@ -1186,7 +1186,7 @@
         },
         {
           "file": "nfl/kansas-city-chiefs/part-0009.json",
-          "count": 48
+          "count": 49
         }
       ]
     },
@@ -1770,7 +1770,7 @@
     },
     {
       "category": "mx/trending",
-      "articles": 507,
+      "articles": 508,
       "files": [
         {
           "file": "mx/trending/part-0001.json",
@@ -1794,7 +1794,7 @@
         },
         {
           "file": "mx/trending/part-0006.json",
-          "count": 7
+          "count": 8
         }
       ]
     },
@@ -2777,6 +2777,20 @@
       ]
     },
     {
+      "category": "nfl/cleveland-browns",
+      "articles": 164,
+      "files": [
+        {
+          "file": "nfl/cleveland-browns/part-0001.json",
+          "count": 100
+        },
+        {
+          "file": "nfl/cleveland-browns/part-0002.json",
+          "count": 64
+        }
+      ]
+    },
+    {
       "category": "boxeo",
       "articles": 163,
       "files": [
@@ -2786,20 +2800,6 @@
         },
         {
           "file": "boxeo/part-0002.json",
-          "count": 63
-        }
-      ]
-    },
-    {
-      "category": "nfl/cleveland-browns",
-      "articles": 163,
-      "files": [
-        {
-          "file": "nfl/cleveland-browns/part-0001.json",
-          "count": 100
-        },
-        {
-          "file": "nfl/cleveland-browns/part-0002.json",
           "count": 63
         }
       ]
@@ -3295,21 +3295,25 @@
       ]
     },
     {
+      "category": "boxing/en",
+      "articles": 101,
+      "files": [
+        {
+          "file": "boxing/en/part-0001.json",
+          "count": 100
+        },
+        {
+          "file": "boxing/en/part-0002.json",
+          "count": 1
+        }
+      ]
+    },
+    {
       "category": "balonmano/balonmano-femenino",
       "articles": 99,
       "files": [
         {
           "file": "balonmano/balonmano-femenino/part-0001.json",
-          "count": 99
-        }
-      ]
-    },
-    {
-      "category": "boxing/en",
-      "articles": 99,
-      "files": [
-        {
-          "file": "boxing/en/part-0001.json",
           "count": 99
         }
       ]
@@ -4835,6 +4839,16 @@
       ]
     },
     {
+      "category": "lifestyle/tv-shows",
+      "articles": 31,
+      "files": [
+        {
+          "file": "lifestyle/tv-shows/part-0001.json",
+          "count": 31
+        }
+      ]
+    },
+    {
       "category": "futbol/burgos",
       "articles": 30,
       "files": [
@@ -4860,16 +4874,6 @@
       "files": [
         {
           "file": "futbol/opinion/part-0001.json",
-          "count": 30
-        }
-      ]
-    },
-    {
-      "category": "lifestyle/tv-shows",
-      "articles": 30,
-      "files": [
-        {
-          "file": "lifestyle/tv-shows/part-0001.json",
           "count": 30
         }
       ]
