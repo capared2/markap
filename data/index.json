@@ -1,12 +1,12 @@
 {
   "source": "marca.com",
-  "generated_at": "2026-12-25T23:45:23.232403Z",
-  "total_articles": 69012,
+  "generated_at": "2026-12-26T04:28:15.338827Z",
+  "total_articles": 69025,
   "total_categories": 522,
   "categories": [
     {
       "category": "mx/futbol",
-      "articles": 5804,
+      "articles": 5808,
       "files": [
         {
           "file": "mx/futbol/part-0001.json",
@@ -242,7 +242,7 @@
         },
         {
           "file": "mx/futbol/part-0059.json",
-          "count": 4
+          "count": 8
         }
       ]
     },
@@ -784,7 +784,7 @@
     },
     {
       "category": "mx/actualidad",
-      "articles": 1477,
+      "articles": 1478,
       "files": [
         {
           "file": "mx/actualidad/part-0001.json",
@@ -844,7 +844,7 @@
         },
         {
           "file": "mx/actualidad/part-0015.json",
-          "count": 77
+          "count": 78
         }
       ]
     },
@@ -1116,7 +1116,7 @@
     },
     {
       "category": "basketball/wnba",
-      "articles": 864,
+      "articles": 865,
       "files": [
         {
           "file": "basketball/wnba/part-0001.json",
@@ -1152,7 +1152,7 @@
         },
         {
           "file": "basketball/wnba/part-0009.json",
-          "count": 64
+          "count": 65
         }
       ]
     },
@@ -1200,7 +1200,7 @@
     },
     {
       "category": "basketball/nba",
-      "articles": 776,
+      "articles": 778,
       "files": [
         {
           "file": "basketball/nba/part-0001.json",
@@ -1232,7 +1232,7 @@
         },
         {
           "file": "basketball/nba/part-0008.json",
-          "count": 76
+          "count": 78
         }
       ]
     },
@@ -1778,7 +1778,7 @@
     },
     {
       "category": "mx/trending",
-      "articles": 510,
+      "articles": 511,
       "files": [
         {
           "file": "mx/trending/part-0001.json",
@@ -1802,7 +1802,7 @@
         },
         {
           "file": "mx/trending/part-0006.json",
-          "count": 10
+          "count": 11
         }
       ]
     },
@@ -2371,6 +2371,24 @@
       ]
     },
     {
+      "category": "mx/nfl",
+      "articles": 292,
+      "files": [
+        {
+          "file": "mx/nfl/part-0001.json",
+          "count": 100
+        },
+        {
+          "file": "mx/nfl/part-0002.json",
+          "count": 100
+        },
+        {
+          "file": "mx/nfl/part-0003.json",
+          "count": 92
+        }
+      ]
+    },
+    {
       "category": "videojuegos/juegos",
       "articles": 292,
       "files": [
@@ -2385,24 +2403,6 @@
         {
           "file": "videojuegos/juegos/part-0003.json",
           "count": 92
-        }
-      ]
-    },
-    {
-      "category": "mx/nfl",
-      "articles": 290,
-      "files": [
-        {
-          "file": "mx/nfl/part-0001.json",
-          "count": 100
-        },
-        {
-          "file": "mx/nfl/part-0002.json",
-          "count": 100
-        },
-        {
-          "file": "mx/nfl/part-0003.json",
-          "count": 90
         }
       ]
     },
@@ -3293,6 +3293,20 @@
       ]
     },
     {
+      "category": "boxing/en",
+      "articles": 103,
+      "files": [
+        {
+          "file": "boxing/en/part-0001.json",
+          "count": 100
+        },
+        {
+          "file": "boxing/en/part-0002.json",
+          "count": 3
+        }
+      ]
+    },
+    {
       "category": "nfl/pittsburgh-steelers",
       "articles": 103,
       "files": [
@@ -3303,20 +3317,6 @@
         {
           "file": "nfl/pittsburgh-steelers/part-0002.json",
           "count": 3
-        }
-      ]
-    },
-    {
-      "category": "boxing/en",
-      "articles": 102,
-      "files": [
-        {
-          "file": "boxing/en/part-0001.json",
-          "count": 100
-        },
-        {
-          "file": "boxing/en/part-0002.json",
-          "count": 2
         }
       ]
     },
@@ -3871,6 +3871,16 @@
       ]
     },
     {
+      "category": "nfl/buffalo-bills",
+      "articles": 63,
+      "files": [
+        {
+          "file": "nfl/buffalo-bills/part-0001.json",
+          "count": 63
+        }
+      ]
+    },
+    {
       "category": "baloncesto/supercopa",
       "articles": 62,
       "files": [
@@ -3896,16 +3906,6 @@
       "files": [
         {
           "file": "golf/en/part-0001.json",
-          "count": 62
-        }
-      ]
-    },
-    {
-      "category": "nfl/buffalo-bills",
-      "articles": 62,
-      "files": [
-        {
-          "file": "nfl/buffalo-bills/part-0001.json",
           "count": 62
         }
       ]
