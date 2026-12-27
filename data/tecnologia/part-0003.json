@@ -1,8 +1,8 @@
 {
   "category": "tecnologia",
   "part": 3,
-  "count": 49,
-  "updated_at": "2026-12-26T18:42:11.310962Z",
+  "count": 50,
+  "updated_at": "2026-12-27T12:40:11.754078Z",
   "articles": [
     {
       "id": "capcut-dias-contados-aplicacion-podria-acabar-llega-grande",
@@ -3191,6 +3191,65 @@
       "is_premium": false,
       "source": "marca.com",
       "scraped_at": "2026-12-26T18:41:31.046302Z"
+    },
+    {
+      "id": "agricultor-almeria-conecta-cosecha-inteligencia-artificial-obtiene-resultado-inedito-preguntarle-mi-cultivo",
+      "url": "https://www.marca.com/tecnologia/2026/12/27/agricultor-almeria-conecta-cosecha-inteligencia-artificial-obtiene-resultado-inedito-preguntarle-mi-cultivo.html",
+      "source_url": "https://www.marca.com/tecnologia/2026/12/27/agricultor-almeria-conecta-cosecha-inteligencia-artificial-obtiene-resultado-inedito-preguntarle-mi-cultivo.html",
+      "category": "tecnologia",
+      "category_path": [
+        "tecnologia"
+      ],
+      "section": "Tecnología",
+      "content_type": null,
+      "breadcrumbs": [],
+      "title": "Un agricultor de Almería conecta su cosecha a la Inteligencia Artificial y obtiene un resultado inédito: \"Puedo preguntarle cómo está mi cultivo\"",
+      "standfirst": "Sensores agrícolas y servidores MCP unifican datos en tiempo real sin sustituir el oficio",
+      "summary": "Sensores agrícolas y servidores MCP unifican datos en tiempo real sin sustituir el oficio",
+      "body": "La digitalización del campo suele chocar con la fragmentación: demasiadas pantallas, alertas dispersas y poco margen para interpretarlas antes de actuar. En ese escenario, el agricultor Gabriel Fernández ha dado un paso poco habitual al integrar la telemetría de su explotación con un sistema conversacional para agilizar el seguimiento diario de su producción.\n\nPara lograrlo, el productor ha explicado el alcance técnico de su montaje con una frase directa: \" He conectado una inteligencia artificial a los sensores de mi invernadero .\" A partir de ahí, el salto operativo es inmediato, tal como resume él mismo: \" Y ahora puedo preguntarle cómo está mi cultivo de pimiento sin tener que consultar varias aplicaciones .\"\n\nUna IA que no gestiona sola, es una herramienta más para controlar el cultivo\n\nEl núcleo de la experiencia no reside en el modelo en sí, sino en el anclaje local de la información que maneja: \" Lo interesante no es la IA. Es que trabaja con datos de mi finca. \" En su explotación, una red de sensores registra temperatura y humedad ambiental, humedad y tensión del suelo, condiciones climáticas y datos y eventos de riego, un volumen que antes exigía saltar entre herramientas.\n\nSegún Fernández, el cuello de botella histórico del sector nunca fue la captación de métricas: \" El problema no es conseguir información .\" La verdadera fricción aparece después: \" El problema es tener tiempo para analizarla y tomar decisiones. \" Para salvar esa distancia, señala una pieza clave: \"Aquí entra algo que probablemente vamos a escuchar mucho en agricultura: los servidores MCP.\" En concreto, detalla: \"He conectado xAgro, Guadalfeo y Netatmo con ORTH.\" De ese modo, añade: \" Así, la IA puede consultar datos de esos sistemas y ayudarme a interpretarlos .\"\n\nEl agricultor traza una frontera nítida entre la teoría genérica y el contexto real de la parcela: \"Una IA convencional puede explicarte cómo se cultiva un pimiento.\" Frente a ello, sostiene: \" Una IA conectada a tus sensores puede consultar qué temperatura se ha registrado esta noche en TU invernadero .\" Aunque advierte con cautela —\" Eso no garantiza que sus recomendaciones sean correctas \"—, subraya que \"Pero cambia bastante el punto de partida.\"\n\nEn la práctica, el sistema funciona como un copiloto de revisión antes de pisar el surco: \" Hoy puedo pedirle que revise los últimos datos disponibles, compare zonas del invernadero y me proponga qué comprobar .\" Luego llega la prueba definitiva en campo —\" Después voy al cultivo y contrasto sus conclusiones\" — bajo una premisa irrenunciable: \"Porque una IA puede analizar información, pero no sustituye mis ojos ni mi experiencia como agricultor.\" Con ese balance, Fernández lanza el debate al sector: \" ¿Confiaríais en una inteligencia artificial para ayudaros a decidir sobre el riego, la nutrición o la sanidad de vuestros cultivos? \"",
+      "paragraphs": [
+        "La digitalización del campo suele chocar con la fragmentación: demasiadas pantallas, alertas dispersas y poco margen para interpretarlas antes de actuar. En ese escenario, el agricultor Gabriel Fernández ha dado un paso poco habitual al integrar la telemetría de su explotación con un sistema conversacional para agilizar el seguimiento diario de su producción.",
+        "Para lograrlo, el productor ha explicado el alcance técnico de su montaje con una frase directa: \" He conectado una inteligencia artificial a los sensores de mi invernadero .\" A partir de ahí, el salto operativo es inmediato, tal como resume él mismo: \" Y ahora puedo preguntarle cómo está mi cultivo de pimiento sin tener que consultar varias aplicaciones .\"",
+        "Una IA que no gestiona sola, es una herramienta más para controlar el cultivo",
+        "El núcleo de la experiencia no reside en el modelo en sí, sino en el anclaje local de la información que maneja: \" Lo interesante no es la IA. Es que trabaja con datos de mi finca. \" En su explotación, una red de sensores registra temperatura y humedad ambiental, humedad y tensión del suelo, condiciones climáticas y datos y eventos de riego, un volumen que antes exigía saltar entre herramientas.",
+        "Según Fernández, el cuello de botella histórico del sector nunca fue la captación de métricas: \" El problema no es conseguir información .\" La verdadera fricción aparece después: \" El problema es tener tiempo para analizarla y tomar decisiones. \" Para salvar esa distancia, señala una pieza clave: \"Aquí entra algo que probablemente vamos a escuchar mucho en agricultura: los servidores MCP.\" En concreto, detalla: \"He conectado xAgro, Guadalfeo y Netatmo con ORTH.\" De ese modo, añade: \" Así, la IA puede consultar datos de esos sistemas y ayudarme a interpretarlos .\"",
+        "El agricultor traza una frontera nítida entre la teoría genérica y el contexto real de la parcela: \"Una IA convencional puede explicarte cómo se cultiva un pimiento.\" Frente a ello, sostiene: \" Una IA conectada a tus sensores puede consultar qué temperatura se ha registrado esta noche en TU invernadero .\" Aunque advierte con cautela —\" Eso no garantiza que sus recomendaciones sean correctas \"—, subraya que \"Pero cambia bastante el punto de partida.\"",
+        "En la práctica, el sistema funciona como un copiloto de revisión antes de pisar el surco: \" Hoy puedo pedirle que revise los últimos datos disponibles, compare zonas del invernadero y me proponga qué comprobar .\" Luego llega la prueba definitiva en campo —\" Después voy al cultivo y contrasto sus conclusiones\" — bajo una premisa irrenunciable: \"Porque una IA puede analizar información, pero no sustituye mis ojos ni mi experiencia como agricultor.\" Con ese balance, Fernández lanza el debate al sector: \" ¿Confiaríais en una inteligencia artificial para ayudaros a decidir sobre el riego, la nutrición o la sanidad de vuestros cultivos? \""
+      ],
+      "word_count": 469,
+      "authors": [
+        "Jorge Moragón"
+      ],
+      "tags": [
+        "tecnología",
+        "Inteligencia Artificial",
+        "almería"
+      ],
+      "published_at": "2026-12-27T12:08:57Z",
+      "modified_at": "2026-12-27T12:08:57Z",
+      "language": "es",
+      "images": [
+        {
+          "url": "https://objetos-xlk.estaticos-marca.com/files/article_main_microformat/uploads/2026/12/27/6b30fefb25255.jpeg",
+          "caption": ""
+        },
+        {
+          "url": "https://objetos-xlk.estaticos-marca.com/files/article_main_microformat_4_3/uploads/2026/12/27/6b30fefb25255.jpeg",
+          "caption": ""
+        },
+        {
+          "url": "https://objetos-xlk.estaticos-marca.com/files/article_main_microformat_1_1/uploads/2026/12/27/6b30fefb25255.jpeg",
+          "caption": ""
+        },
+        {
+          "url": "https://objetos-xlk.estaticos-marca.com/uploads/2026/12/27/6b30fefb25255.jpeg",
+          "caption": "Un agricultor de Almería conecta su cosecha a la Inteligencia Artificial y obtiene un resultado inédito: \"Puedo preguntarle cómo está mi cultivo\" Twitter / @GermanAgrolife"
+        }
+      ],
+      "videos": [],
+      "is_premium": false,
+      "source": "marca.com",
+      "scraped_at": "2026-12-27T12:39:14.712489Z"
     }
   ]
 }
