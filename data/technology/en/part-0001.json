@@ -1,8 +1,8 @@
 {
   "category": "technology/en",
   "part": 1,
-  "count": 59,
-  "updated_at": "2026-12-28T15:34:49.809562Z",
+  "count": 60,
+  "updated_at": "2026-12-30T04:50:06.873190Z",
   "articles": [
     {
       "id": "mark-zuckerberg-and-his-wife-make-an-extravagant-wish-come-true-with-billionaire-money",
@@ -4111,6 +4111,82 @@
       "is_premium": false,
       "source": "marca.com",
       "scraped_at": "2026-12-28T15:32:44.123133Z"
+    },
+    {
+      "id": "major-google-security-breach-exposes-ai-system-used-by-130-million-americans",
+      "url": "https://www.marca.com/en/technology/2026/12/29/major-google-security-breach-exposes-ai-system-used-by-130-million-americans.html",
+      "source_url": "https://www.marca.com/en/technology/2026/12/29/major-google-security-breach-exposes-ai-system-used-by-130-million-americans.html",
+      "category": "technology/en",
+      "category_path": [
+        "en",
+        "technology"
+      ],
+      "section": "Technology",
+      "content_type": null,
+      "breadcrumbs": [
+        "Home",
+        "Technology"
+      ],
+      "title": "Major Google security breach exposes AI system used by 130 million Americans",
+      "standfirst": "The cyberattack has raised concerns about AI security after an intruder gained access to sensitive technology behind Google's popular chatbot",
+      "summary": "The cyberattack has raised concerns about AI security after an intruder gained access to sensitive technology behind Google's popular chatbot",
+      "body": "Google’s disclosure of a cyber intrusion has raised fresh questions about the security of artificial intelligence systems powering its products.\n\nAlphabet, the company’s parent, revealed that an attacker copied code from versions of two Gemini models after accessing a cloud-based testing environment during the Christmas holiday.\n\nThe incident occurred on December 24 and 25, according to a regulatory filing and a statement published by Google on Tuesday.\n\nThe intruder exploited a vulnerability involving an employee credential, gaining access to a separate environment where Gemini models were hosted. Google said its security teams subsequently blocked the attacker from accessing the testing system.\n\nThe stolen material came from Gemini 4 Hydrogen and Gemini 4 Carbon. Carbon is designed to handle more complex tasks, while Hydrogen serves as an underlying AI engine supporting the chatbot's assistant capabilities. Both models form part of Google's broader efforts to compete with leading artificial intelligence developers.\n\nThe company hasn't explained exactly which portions of the models' code were copied, leaving an important question unanswered: whether the stolen files could reveal sensitive design details or make it easier to reproduce parts of the technology.\n\nGoogle said it found no evidence that the attacker altered either model, accessed customer or user information, obtained training data, or received help from an employee.\n\nThe company also reported no indication that other models, including unreleased next-generation systems, were compromised. Its products and operations continue normally, and law enforcement is assisting with the investigation.\n\nWhy the stolen Gemini code could create security concerns\n\nThe potential consequences depend heavily on what the attacker obtained. Ordinary software code can reveal how a system is assembled and where weaknesses might exist. More sensitive components, such as trained parameters known as model weights, could carry greater value by helping another party reproduce a model's capabilities.\n\nGoogle hasn't confirmed that model weights were taken, meaning claims that hackers now possess a complete or unrestricted copy of Gemini would be premature.\n\nEven without the underlying model weights, access to internal code may offer clues about security safeguards and system architecture. That information could help malicious actors identify weaknesses or attempt to circumvent protections built into the public chatbot.\n\nThese safeguards are designed to prevent AI systems from providing assistance with dangerous activities, including developing malicious software or creating biological threats. Criminals who discover ways around these restrictions could potentially misuse the technology.\n\nThe breach comes as technology companies face growing pressure to protect valuable AI systems from theft and misuse. Microsoft's president, Brad Smith , previously warned that artificial intelligence is dramatically increasing the capabilities available to cybercriminals, making it harder for security teams to keep pace with emerging threats.\n\nGoogle's incident highlights the growing importance of protecting proprietary AI technology as competition intensifies across the industry.\n\nThe investigation should eventually clarify what was copied and whether the exposure creates risks beyond the potential loss of Google's intellectual property.",
+      "paragraphs": [
+        "Google’s disclosure of a cyber intrusion has raised fresh questions about the security of artificial intelligence systems powering its products.",
+        "Alphabet, the company’s parent, revealed that an attacker copied code from versions of two Gemini models after accessing a cloud-based testing environment during the Christmas holiday.",
+        "The incident occurred on December 24 and 25, according to a regulatory filing and a statement published by Google on Tuesday.",
+        "The intruder exploited a vulnerability involving an employee credential, gaining access to a separate environment where Gemini models were hosted. Google said its security teams subsequently blocked the attacker from accessing the testing system.",
+        "The stolen material came from Gemini 4 Hydrogen and Gemini 4 Carbon. Carbon is designed to handle more complex tasks, while Hydrogen serves as an underlying AI engine supporting the chatbot's assistant capabilities. Both models form part of Google's broader efforts to compete with leading artificial intelligence developers.",
+        "The company hasn't explained exactly which portions of the models' code were copied, leaving an important question unanswered: whether the stolen files could reveal sensitive design details or make it easier to reproduce parts of the technology.",
+        "Google said it found no evidence that the attacker altered either model, accessed customer or user information, obtained training data, or received help from an employee.",
+        "The company also reported no indication that other models, including unreleased next-generation systems, were compromised. Its products and operations continue normally, and law enforcement is assisting with the investigation.",
+        "Why the stolen Gemini code could create security concerns",
+        "The potential consequences depend heavily on what the attacker obtained. Ordinary software code can reveal how a system is assembled and where weaknesses might exist. More sensitive components, such as trained parameters known as model weights, could carry greater value by helping another party reproduce a model's capabilities.",
+        "Google hasn't confirmed that model weights were taken, meaning claims that hackers now possess a complete or unrestricted copy of Gemini would be premature.",
+        "Even without the underlying model weights, access to internal code may offer clues about security safeguards and system architecture. That information could help malicious actors identify weaknesses or attempt to circumvent protections built into the public chatbot.",
+        "These safeguards are designed to prevent AI systems from providing assistance with dangerous activities, including developing malicious software or creating biological threats. Criminals who discover ways around these restrictions could potentially misuse the technology.",
+        "The breach comes as technology companies face growing pressure to protect valuable AI systems from theft and misuse. Microsoft's president, Brad Smith , previously warned that artificial intelligence is dramatically increasing the capabilities available to cybercriminals, making it harder for security teams to keep pace with emerging threats.",
+        "Google's incident highlights the growing importance of protecting proprietary AI technology as competition intensifies across the industry.",
+        "The investigation should eventually clarify what was copied and whether the exposure creates risks beyond the potential loss of Google's intellectual property."
+      ],
+      "word_count": 480,
+      "authors": [
+        "Adriano Boin"
+      ],
+      "tags": [
+        "Technology",
+        "Google",
+        "US News"
+      ],
+      "published_at": "2026-12-29T21:52:27Z",
+      "modified_at": "2026-12-29T21:52:27Z",
+      "language": "en-US",
+      "images": [
+        {
+          "url": "https://e00-xlk-ue-marca-en.uecdn.es/files/article_main_microformat/uploads/2026/04/28/17764150144750.jpeg",
+          "caption": ""
+        },
+        {
+          "url": "https://e00-xlk-ue-marca-en.uecdn.es/files/article_main_microformat_4_3/uploads/2026/04/28/17764150144750.jpeg",
+          "caption": ""
+        },
+        {
+          "url": "https://e00-xlk-ue-marca-en.uecdn.es/files/article_main_microformat_1_1/uploads/2026/04/28/17764150144750.jpeg",
+          "caption": ""
+        },
+        {
+          "url": "https://e00-xlk-ue-marca-en.uecdn.es/uploads/2026/04/28/17764150144750.jpeg",
+          "caption": "Google sign"
+        },
+        {
+          "url": "https://e00-xlk-ue-marca-en.uecdn.es/files/avatar_92/uploads/2026/10/05/6ac3833295e83.png",
+          "caption": ""
+        }
+      ],
+      "videos": [],
+      "is_premium": false,
+      "source": "marca.com",
+      "scraped_at": "2026-12-30T04:50:02.646489Z"
     }
   ]
 }

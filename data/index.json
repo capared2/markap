@@ -1,12 +1,12 @@
 {
   "source": "marca.com",
-  "generated_at": "2026-12-29T23:06:27.822406Z",
-  "total_articles": 70376,
+  "generated_at": "2026-12-30T04:50:09.330551Z",
+  "total_articles": 70408,
   "total_categories": 524,
   "categories": [
     {
       "category": "mx/futbol",
-      "articles": 5915,
+      "articles": 5929,
       "files": [
         {
           "file": "mx/futbol/part-0001.json",
@@ -246,7 +246,7 @@
         },
         {
           "file": "mx/futbol/part-0060.json",
-          "count": 15
+          "count": 29
         }
       ]
     },
@@ -796,7 +796,7 @@
     },
     {
       "category": "mx/actualidad",
-      "articles": 1539,
+      "articles": 1542,
       "files": [
         {
           "file": "mx/actualidad/part-0001.json",
@@ -860,7 +860,7 @@
         },
         {
           "file": "mx/actualidad/part-0016.json",
-          "count": 39
+          "count": 42
         }
       ]
     },
@@ -1178,7 +1178,7 @@
     },
     {
       "category": "nfl/kansas-city-chiefs",
-      "articles": 871,
+      "articles": 873,
       "files": [
         {
           "file": "nfl/kansas-city-chiefs/part-0001.json",
@@ -1214,13 +1214,13 @@
         },
         {
           "file": "nfl/kansas-city-chiefs/part-0009.json",
-          "count": 71
+          "count": 73
         }
       ]
     },
     {
       "category": "basketball/nba",
-      "articles": 809,
+      "articles": 810,
       "files": [
         {
           "file": "basketball/nba/part-0001.json",
@@ -1256,7 +1256,7 @@
         },
         {
           "file": "basketball/nba/part-0009.json",
-          "count": 9
+          "count": 10
         }
       ]
     },
@@ -1913,34 +1913,8 @@
       ]
     },
     {
-      "category": "nfl/dallas-cowboys",
-      "articles": 456,
-      "files": [
-        {
-          "file": "nfl/dallas-cowboys/part-0001.json",
-          "count": 100
-        },
-        {
-          "file": "nfl/dallas-cowboys/part-0002.json",
-          "count": 100
-        },
-        {
-          "file": "nfl/dallas-cowboys/part-0003.json",
-          "count": 100
-        },
-        {
-          "file": "nfl/dallas-cowboys/part-0004.json",
-          "count": 100
-        },
-        {
-          "file": "nfl/dallas-cowboys/part-0005.json",
-          "count": 56
-        }
-      ]
-    },
-    {
       "category": "baloncesto/euroliga",
-      "articles": 455,
+      "articles": 458,
       "files": [
         {
           "file": "baloncesto/euroliga/part-0001.json",
@@ -1960,7 +1934,33 @@
         },
         {
           "file": "baloncesto/euroliga/part-0005.json",
-          "count": 55
+          "count": 58
+        }
+      ]
+    },
+    {
+      "category": "nfl/dallas-cowboys",
+      "articles": 458,
+      "files": [
+        {
+          "file": "nfl/dallas-cowboys/part-0001.json",
+          "count": 100
+        },
+        {
+          "file": "nfl/dallas-cowboys/part-0002.json",
+          "count": 100
+        },
+        {
+          "file": "nfl/dallas-cowboys/part-0003.json",
+          "count": 100
+        },
+        {
+          "file": "nfl/dallas-cowboys/part-0004.json",
+          "count": 100
+        },
+        {
+          "file": "nfl/dallas-cowboys/part-0005.json",
+          "count": 58
         }
       ]
     },
@@ -2440,7 +2440,7 @@
     },
     {
       "category": "nfl/en",
-      "articles": 288,
+      "articles": 289,
       "files": [
         {
           "file": "nfl/en/part-0001.json",
@@ -2452,13 +2452,13 @@
         },
         {
           "file": "nfl/en/part-0003.json",
-          "count": 88
+          "count": 89
         }
       ]
     },
     {
       "category": "football/en",
-      "articles": 287,
+      "articles": 288,
       "files": [
         {
           "file": "football/en/part-0001.json",
@@ -2470,7 +2470,7 @@
         },
         {
           "file": "football/en/part-0003.json",
-          "count": 87
+          "count": 88
         }
       ]
     },
@@ -2807,6 +2807,20 @@
       ]
     },
     {
+      "category": "futbol/album",
+      "articles": 170,
+      "files": [
+        {
+          "file": "futbol/album/part-0001.json",
+          "count": 100
+        },
+        {
+          "file": "futbol/album/part-0002.json",
+          "count": 70
+        }
+      ]
+    },
+    {
       "category": "tiramillas/lujo",
       "articles": 170,
       "files": [
@@ -2817,20 +2831,6 @@
         {
           "file": "tiramillas/lujo/part-0002.json",
           "count": 70
-        }
-      ]
-    },
-    {
-      "category": "futbol/album",
-      "articles": 169,
-      "files": [
-        {
-          "file": "futbol/album/part-0001.json",
-          "count": 100
-        },
-        {
-          "file": "futbol/album/part-0002.json",
-          "count": 69
         }
       ]
     },
@@ -2976,7 +2976,7 @@
     },
     {
       "category": "futbol/las-palmas",
-      "articles": 138,
+      "articles": 139,
       "files": [
         {
           "file": "futbol/las-palmas/part-0001.json",
@@ -2984,7 +2984,7 @@
         },
         {
           "file": "futbol/las-palmas/part-0002.json",
-          "count": 38
+          "count": 39
         }
       ]
     },
@@ -3325,6 +3325,20 @@
       ]
     },
     {
+      "category": "nfl/pittsburgh-steelers",
+      "articles": 107,
+      "files": [
+        {
+          "file": "nfl/pittsburgh-steelers/part-0001.json",
+          "count": 100
+        },
+        {
+          "file": "nfl/pittsburgh-steelers/part-0002.json",
+          "count": 7
+        }
+      ]
+    },
+    {
       "category": "futbol/racing-santander",
       "articles": 106,
       "files": [
@@ -3334,20 +3348,6 @@
         },
         {
           "file": "futbol/racing-santander/part-0002.json",
-          "count": 6
-        }
-      ]
-    },
-    {
-      "category": "nfl/pittsburgh-steelers",
-      "articles": 106,
-      "files": [
-        {
-          "file": "nfl/pittsburgh-steelers/part-0001.json",
-          "count": 100
-        },
-        {
-          "file": "nfl/pittsburgh-steelers/part-0002.json",
           "count": 6
         }
       ]
@@ -3438,11 +3438,11 @@
     },
     {
       "category": "lifestyle/en",
-      "articles": 94,
+      "articles": 95,
       "files": [
         {
           "file": "lifestyle/en/part-0001.json",
-          "count": 94
+          "count": 95
         }
       ]
     },
@@ -3977,6 +3977,16 @@
       ]
     },
     {
+      "category": "technology/en",
+      "articles": 60,
+      "files": [
+        {
+          "file": "technology/en/part-0001.json",
+          "count": 60
+        }
+      ]
+    },
+    {
       "category": "atletismo/san-silvestre-vallecana",
       "articles": 59,
       "files": [
@@ -3992,16 +4002,6 @@
       "files": [
         {
           "file": "regalos-promociones/moda-belleza/part-0001.json",
-          "count": 59
-        }
-      ]
-    },
-    {
-      "category": "technology/en",
-      "articles": 59,
-      "files": [
-        {
-          "file": "technology/en/part-0001.json",
           "count": 59
         }
       ]
