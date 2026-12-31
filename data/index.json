@@ -1,12 +1,12 @@
 {
   "source": "marca.com",
-  "generated_at": "2026-12-30T22:40:42.898789Z",
-  "total_articles": 70756,
+  "generated_at": "2026-12-31T02:11:03.169140Z",
+  "total_articles": 70780,
   "total_categories": 525,
   "categories": [
     {
       "category": "mx/futbol",
-      "articles": 5945,
+      "articles": 5952,
       "files": [
         {
           "file": "mx/futbol/part-0001.json",
@@ -246,7 +246,7 @@
         },
         {
           "file": "mx/futbol/part-0060.json",
-          "count": 45
+          "count": 52
         }
       ]
     },
@@ -550,7 +550,7 @@
     },
     {
       "category": "futbol",
-      "articles": 2032,
+      "articles": 2033,
       "files": [
         {
           "file": "futbol/part-0001.json",
@@ -634,7 +634,7 @@
         },
         {
           "file": "futbol/part-0021.json",
-          "count": 32
+          "count": 33
         }
       ]
     },
@@ -796,7 +796,7 @@
     },
     {
       "category": "mx/actualidad",
-      "articles": 1554,
+      "articles": 1555,
       "files": [
         {
           "file": "mx/actualidad/part-0001.json",
@@ -860,7 +860,7 @@
         },
         {
           "file": "mx/actualidad/part-0016.json",
-          "count": 54
+          "count": 55
         }
       ]
     },
@@ -1136,7 +1136,7 @@
     },
     {
       "category": "basketball/wnba",
-      "articles": 887,
+      "articles": 889,
       "files": [
         {
           "file": "basketball/wnba/part-0001.json",
@@ -1172,7 +1172,7 @@
         },
         {
           "file": "basketball/wnba/part-0009.json",
-          "count": 87
+          "count": 89
         }
       ]
     },
@@ -1220,7 +1220,7 @@
     },
     {
       "category": "basketball/nba",
-      "articles": 817,
+      "articles": 819,
       "files": [
         {
           "file": "basketball/nba/part-0001.json",
@@ -1256,7 +1256,7 @@
         },
         {
           "file": "basketball/nba/part-0009.json",
-          "count": 17
+          "count": 19
         }
       ]
     },
@@ -1300,7 +1300,7 @@
     },
     {
       "category": "futbol/premier-league",
-      "articles": 776,
+      "articles": 777,
       "files": [
         {
           "file": "futbol/premier-league/part-0001.json",
@@ -1332,7 +1332,7 @@
         },
         {
           "file": "futbol/premier-league/part-0008.json",
-          "count": 76
+          "count": 77
         }
       ]
     },
@@ -1618,7 +1618,7 @@
     },
     {
       "category": "tiramillas/ciencia",
-      "articles": 643,
+      "articles": 644,
       "files": [
         {
           "file": "tiramillas/ciencia/part-0001.json",
@@ -1646,7 +1646,7 @@
         },
         {
           "file": "tiramillas/ciencia/part-0007.json",
-          "count": 43
+          "count": 44
         }
       ]
     },
@@ -1802,7 +1802,7 @@
     },
     {
       "category": "mx/trending",
-      "articles": 521,
+      "articles": 522,
       "files": [
         {
           "file": "mx/trending/part-0001.json",
@@ -1826,7 +1826,7 @@
         },
         {
           "file": "mx/trending/part-0006.json",
-          "count": 21
+          "count": 22
         }
       ]
     },
@@ -1888,7 +1888,7 @@
     },
     {
       "category": "baloncesto/acb",
-      "articles": 471,
+      "articles": 472,
       "files": [
         {
           "file": "baloncesto/acb/part-0001.json",
@@ -1908,13 +1908,13 @@
         },
         {
           "file": "baloncesto/acb/part-0005.json",
-          "count": 71
+          "count": 72
         }
       ]
     },
     {
       "category": "baloncesto/euroliga",
-      "articles": 463,
+      "articles": 464,
       "files": [
         {
           "file": "baloncesto/euroliga/part-0001.json",
@@ -1934,13 +1934,13 @@
         },
         {
           "file": "baloncesto/euroliga/part-0005.json",
-          "count": 63
+          "count": 64
         }
       ]
     },
     {
       "category": "nfl/dallas-cowboys",
-      "articles": 460,
+      "articles": 461,
       "files": [
         {
           "file": "nfl/dallas-cowboys/part-0001.json",
@@ -1960,7 +1960,7 @@
         },
         {
           "file": "nfl/dallas-cowboys/part-0005.json",
-          "count": 60
+          "count": 61
         }
       ]
     },
@@ -2044,7 +2044,7 @@
     },
     {
       "category": "ncaa/en",
-      "articles": 414,
+      "articles": 415,
       "files": [
         {
           "file": "ncaa/en/part-0001.json",
@@ -2064,7 +2064,7 @@
         },
         {
           "file": "ncaa/en/part-0005.json",
-          "count": 14
+          "count": 15
         }
       ]
     },
@@ -2421,6 +2421,24 @@
       ]
     },
     {
+      "category": "football/en",
+      "articles": 295,
+      "files": [
+        {
+          "file": "football/en/part-0001.json",
+          "count": 100
+        },
+        {
+          "file": "football/en/part-0002.json",
+          "count": 100
+        },
+        {
+          "file": "football/en/part-0003.json",
+          "count": 95
+        }
+      ]
+    },
+    {
       "category": "videojuegos/juegos",
       "articles": 295,
       "files": [
@@ -2435,24 +2453,6 @@
         {
           "file": "videojuegos/juegos/part-0003.json",
           "count": 95
-        }
-      ]
-    },
-    {
-      "category": "football/en",
-      "articles": 293,
-      "files": [
-        {
-          "file": "football/en/part-0001.json",
-          "count": 100
-        },
-        {
-          "file": "football/en/part-0002.json",
-          "count": 100
-        },
-        {
-          "file": "football/en/part-0003.json",
-          "count": 93
         }
       ]
     },
@@ -2822,7 +2822,7 @@
     },
     {
       "category": "futbol/album",
-      "articles": 170,
+      "articles": 171,
       "files": [
         {
           "file": "futbol/album/part-0001.json",
@@ -2830,7 +2830,7 @@
         },
         {
           "file": "futbol/album/part-0002.json",
-          "count": 70
+          "count": 71
         }
       ]
     },
@@ -4095,6 +4095,16 @@
       ]
     },
     {
+      "category": "nfl/new-york-giants",
+      "articles": 55,
+      "files": [
+        {
+          "file": "nfl/new-york-giants/part-0001.json",
+          "count": 55
+        }
+      ]
+    },
+    {
       "category": "atletismo/europeo",
       "articles": 54,
       "files": [
@@ -4150,16 +4160,6 @@
       "files": [
         {
           "file": "mx/otros-deportes/part-0001.json",
-          "count": 54
-        }
-      ]
-    },
-    {
-      "category": "nfl/new-york-giants",
-      "articles": 54,
-      "files": [
-        {
-          "file": "nfl/new-york-giants/part-0001.json",
           "count": 54
         }
       ]
