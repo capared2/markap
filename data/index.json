@@ -1,12 +1,12 @@
 {
   "source": "marca.com",
-  "generated_at": "2027-01-01T01:14:48.435709Z",
-  "total_articles": 71039,
+  "generated_at": "2027-01-01T09:18:27.742856Z",
+  "total_articles": 71061,
   "total_categories": 525,
   "categories": [
     {
       "category": "mx/futbol",
-      "articles": 5970,
+      "articles": 5971,
       "files": [
         {
           "file": "mx/futbol/part-0001.json",
@@ -246,13 +246,13 @@
         },
         {
           "file": "mx/futbol/part-0060.json",
-          "count": 70
+          "count": 71
         }
       ]
     },
     {
       "category": "tiramillas/sociedad",
-      "articles": 2563,
+      "articles": 2566,
       "files": [
         {
           "file": "tiramillas/sociedad/part-0001.json",
@@ -356,7 +356,7 @@
         },
         {
           "file": "tiramillas/sociedad/part-0026.json",
-          "count": 63
+          "count": 66
         }
       ]
     },
@@ -722,7 +722,7 @@
     },
     {
       "category": "futbol/real-madrid",
-      "articles": 1708,
+      "articles": 1710,
       "files": [
         {
           "file": "futbol/real-madrid/part-0001.json",
@@ -794,13 +794,13 @@
         },
         {
           "file": "futbol/real-madrid/part-0018.json",
-          "count": 8
+          "count": 10
         }
       ]
     },
     {
       "category": "mx/actualidad",
-      "articles": 1569,
+      "articles": 1570,
       "files": [
         {
           "file": "mx/actualidad/part-0001.json",
@@ -864,7 +864,7 @@
         },
         {
           "file": "mx/actualidad/part-0016.json",
-          "count": 69
+          "count": 70
         }
       ]
     },
@@ -990,7 +990,7 @@
     },
     {
       "category": "tiramillas/economia",
-      "articles": 1219,
+      "articles": 1220,
       "files": [
         {
           "file": "tiramillas/economia/part-0001.json",
@@ -1042,7 +1042,7 @@
         },
         {
           "file": "tiramillas/economia/part-0013.json",
-          "count": 19
+          "count": 20
         }
       ]
     },
@@ -1308,7 +1308,7 @@
     },
     {
       "category": "futbol/premier-league",
-      "articles": 779,
+      "articles": 780,
       "files": [
         {
           "file": "futbol/premier-league/part-0001.json",
@@ -1340,7 +1340,7 @@
         },
         {
           "file": "futbol/premier-league/part-0008.json",
-          "count": 79
+          "count": 80
         }
       ]
     },
@@ -1422,7 +1422,7 @@
     },
     {
       "category": "ciclismo",
-      "articles": 694,
+      "articles": 697,
       "files": [
         {
           "file": "ciclismo/part-0001.json",
@@ -1450,7 +1450,7 @@
         },
         {
           "file": "ciclismo/part-0007.json",
-          "count": 94
+          "count": 97
         }
       ]
     },
@@ -1490,7 +1490,7 @@
     },
     {
       "category": "tiramillas/television",
-      "articles": 676,
+      "articles": 679,
       "files": [
         {
           "file": "tiramillas/television/part-0001.json",
@@ -1518,7 +1518,7 @@
         },
         {
           "file": "tiramillas/television/part-0007.json",
-          "count": 76
+          "count": 79
         }
       ]
     },
@@ -1720,7 +1720,7 @@
     },
     {
       "category": "tenis",
-      "articles": 574,
+      "articles": 578,
       "files": [
         {
           "file": "tenis/part-0001.json",
@@ -1744,7 +1744,7 @@
         },
         {
           "file": "tenis/part-0006.json",
-          "count": 74
+          "count": 78
         }
       ]
     },
@@ -2026,7 +2026,7 @@
     },
     {
       "category": "futbol/betis",
-      "articles": 426,
+      "articles": 427,
       "files": [
         {
           "file": "futbol/betis/part-0001.json",
@@ -2046,7 +2046,7 @@
         },
         {
           "file": "futbol/betis/part-0005.json",
-          "count": 26
+          "count": 27
         }
       ]
     },
@@ -2941,6 +2941,20 @@
       ]
     },
     {
+      "category": "futbol/espanyol",
+      "articles": 143,
+      "files": [
+        {
+          "file": "futbol/espanyol/part-0001.json",
+          "count": 100
+        },
+        {
+          "file": "futbol/espanyol/part-0002.json",
+          "count": 43
+        }
+      ]
+    },
+    {
       "category": "futbol/alaves",
       "articles": 142,
       "files": [
@@ -2950,20 +2964,6 @@
         },
         {
           "file": "futbol/alaves/part-0002.json",
-          "count": 42
-        }
-      ]
-    },
-    {
-      "category": "futbol/espanyol",
-      "articles": 142,
-      "files": [
-        {
-          "file": "futbol/espanyol/part-0001.json",
-          "count": 100
-        },
-        {
-          "file": "futbol/espanyol/part-0002.json",
           "count": 42
         }
       ]
@@ -3054,7 +3054,7 @@
     },
     {
       "category": "bienestar/alimentacion",
-      "articles": 126,
+      "articles": 127,
       "files": [
         {
           "file": "bienestar/alimentacion/part-0001.json",
@@ -3062,7 +3062,7 @@
         },
         {
           "file": "bienestar/alimentacion/part-0002.json",
-          "count": 26
+          "count": 27
         }
       ]
     },

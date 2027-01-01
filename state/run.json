@@ -1,32 +1,37 @@
 {
-  "updated_at": "2027-01-01T01:14:48.739695Z",
-  "seen": 71717,
+  "updated_at": "2027-01-01T09:18:28.004655Z",
+  "seen": 71739,
   "pending": 0,
   "failed": 729,
-  "empty": 5354,
-  "abandoned": 3237,
+  "empty": 5355,
+  "abandoned": 3242,
   "last_run": {
     "mode": "incremental",
-    "discovered": 11879,
+    "discovered": 11894,
     "queued": 39,
     "fetched": 39,
-    "saved": 16,
+    "saved": 22,
     "skipped_old": 0,
-    "skipped_empty": 23,
+    "skipped_empty": 17,
     "failed": 0,
     "categories": {
-      "mx/futbol": 6,
-      "mx/actualidad": 3,
-      "atletismo/san-silvestre-vallecana": 3,
-      "nfl/kansas-city-chiefs": 1,
-      "nfl/dallas-cowboys": 1,
-      "lifestyle/world-news": 1,
-      "basketball/wnba": 1
+      "tenis": 4,
+      "futbol/real-madrid": 2,
+      "tiramillas/television": 3,
+      "tiramillas/sociedad": 3,
+      "futbol/espanyol": 1,
+      "ciclismo": 3,
+      "futbol/premier-league": 1,
+      "tiramillas/economia": 1,
+      "mx/actualidad": 1,
+      "mx/futbol": 1,
+      "futbol/betis": 1,
+      "bienestar/alimentacion": 1
     },
     "seo": {
-      "generated_at": "2027-01-01T01:14:48.673454Z",
+      "generated_at": "2027-01-01T09:18:27.951770Z",
       "site_url": "https://jomperr.com",
-      "total_urls": 71589,
+      "total_urls": 71611,
       "sitemaps": [
         "sitemap-secciones.xml",
         "sitemap-news.xml",
@@ -34,11 +39,11 @@
         "sitemap-noticias-0002.xml",
         "sitemap-noticias-0003.xml"
       ],
-      "news_urls": 641
+      "news_urls": 590
     },
-    "total_articles": 71039,
+    "total_articles": 71061,
     "total_categories": 525,
-    "duration_seconds": 288.4,
+    "duration_seconds": 232.0,
     "http": {
       "requests": 377,
       "errors": 6,
