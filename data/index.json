@@ -1,12 +1,12 @@
 {
   "source": "marca.com",
-  "generated_at": "2026-12-31T19:33:21.620899Z",
-  "total_articles": 71023,
+  "generated_at": "2027-01-01T01:14:48.435709Z",
+  "total_articles": 71039,
   "total_categories": 525,
   "categories": [
     {
       "category": "mx/futbol",
-      "articles": 5964,
+      "articles": 5970,
       "files": [
         {
           "file": "mx/futbol/part-0001.json",
@@ -246,7 +246,7 @@
         },
         {
           "file": "mx/futbol/part-0060.json",
-          "count": 64
+          "count": 70
         }
       ]
     },
@@ -800,7 +800,7 @@
     },
     {
       "category": "mx/actualidad",
-      "articles": 1566,
+      "articles": 1569,
       "files": [
         {
           "file": "mx/actualidad/part-0001.json",
@@ -864,7 +864,7 @@
         },
         {
           "file": "mx/actualidad/part-0016.json",
-          "count": 66
+          "count": 69
         }
       ]
     },
@@ -1144,7 +1144,7 @@
     },
     {
       "category": "basketball/wnba",
-      "articles": 889,
+      "articles": 890,
       "files": [
         {
           "file": "basketball/wnba/part-0001.json",
@@ -1180,13 +1180,13 @@
         },
         {
           "file": "basketball/wnba/part-0009.json",
-          "count": 89
+          "count": 90
         }
       ]
     },
     {
       "category": "nfl/kansas-city-chiefs",
-      "articles": 876,
+      "articles": 877,
       "files": [
         {
           "file": "nfl/kansas-city-chiefs/part-0001.json",
@@ -1222,7 +1222,7 @@
         },
         {
           "file": "nfl/kansas-city-chiefs/part-0009.json",
-          "count": 76
+          "count": 77
         }
       ]
     },
@@ -1948,7 +1948,7 @@
     },
     {
       "category": "nfl/dallas-cowboys",
-      "articles": 463,
+      "articles": 464,
       "files": [
         {
           "file": "nfl/dallas-cowboys/part-0001.json",
@@ -1968,7 +1968,7 @@
         },
         {
           "file": "nfl/dallas-cowboys/part-0005.json",
-          "count": 63
+          "count": 64
         }
       ]
     },
@@ -2682,7 +2682,7 @@
     },
     {
       "category": "lifestyle/world-news",
-      "articles": 215,
+      "articles": 216,
       "files": [
         {
           "file": "lifestyle/world-news/part-0001.json",
@@ -2694,7 +2694,7 @@
         },
         {
           "file": "lifestyle/world-news/part-0003.json",
-          "count": 15
+          "count": 16
         }
       ]
     },
@@ -3863,6 +3863,16 @@
       ]
     },
     {
+      "category": "atletismo/san-silvestre-vallecana",
+      "articles": 66,
+      "files": [
+        {
+          "file": "atletismo/san-silvestre-vallecana/part-0001.json",
+          "count": 66
+        }
+      ]
+    },
+    {
       "category": "ciclismo/tour-francia",
       "articles": 66,
       "files": [
@@ -3929,16 +3939,6 @@
         {
           "file": "olimpismo/part-0001.json",
           "count": 65
-        }
-      ]
-    },
-    {
-      "category": "atletismo/san-silvestre-vallecana",
-      "articles": 63,
-      "files": [
-        {
-          "file": "atletismo/san-silvestre-vallecana/part-0001.json",
-          "count": 63
         }
       ]
     },
