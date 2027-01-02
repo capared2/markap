@@ -1,12 +1,12 @@
 {
   "source": "marca.com",
-  "generated_at": "2027-01-01T23:17:22.681755Z",
-  "total_articles": 71253,
+  "generated_at": "2027-01-02T04:45:09.064356Z",
+  "total_articles": 71276,
   "total_categories": 525,
   "categories": [
     {
       "category": "mx/futbol",
-      "articles": 5981,
+      "articles": 5990,
       "files": [
         {
           "file": "mx/futbol/part-0001.json",
@@ -246,7 +246,7 @@
         },
         {
           "file": "mx/futbol/part-0060.json",
-          "count": 81
+          "count": 90
         }
       ]
     },
@@ -800,7 +800,7 @@
     },
     {
       "category": "mx/actualidad",
-      "articles": 1580,
+      "articles": 1583,
       "files": [
         {
           "file": "mx/actualidad/part-0001.json",
@@ -864,7 +864,7 @@
         },
         {
           "file": "mx/actualidad/part-0016.json",
-          "count": 80
+          "count": 83
         }
       ]
     },
@@ -1274,7 +1274,7 @@
     },
     {
       "category": "baloncesto/nba",
-      "articles": 787,
+      "articles": 789,
       "files": [
         {
           "file": "baloncesto/nba/part-0001.json",
@@ -1306,7 +1306,7 @@
         },
         {
           "file": "baloncesto/nba/part-0008.json",
-          "count": 87
+          "count": 89
         }
       ]
     },
@@ -1900,7 +1900,7 @@
     },
     {
       "category": "baloncesto/acb",
-      "articles": 477,
+      "articles": 478,
       "files": [
         {
           "file": "baloncesto/acb/part-0001.json",
@@ -1920,7 +1920,33 @@
         },
         {
           "file": "baloncesto/acb/part-0005.json",
-          "count": 77
+          "count": 78
+        }
+      ]
+    },
+    {
+      "category": "nfl/dallas-cowboys",
+      "articles": 465,
+      "files": [
+        {
+          "file": "nfl/dallas-cowboys/part-0001.json",
+          "count": 100
+        },
+        {
+          "file": "nfl/dallas-cowboys/part-0002.json",
+          "count": 100
+        },
+        {
+          "file": "nfl/dallas-cowboys/part-0003.json",
+          "count": 100
+        },
+        {
+          "file": "nfl/dallas-cowboys/part-0004.json",
+          "count": 100
+        },
+        {
+          "file": "nfl/dallas-cowboys/part-0005.json",
+          "count": 65
         }
       ]
     },
@@ -1946,32 +1972,6 @@
         },
         {
           "file": "baloncesto/euroliga/part-0005.json",
-          "count": 64
-        }
-      ]
-    },
-    {
-      "category": "nfl/dallas-cowboys",
-      "articles": 464,
-      "files": [
-        {
-          "file": "nfl/dallas-cowboys/part-0001.json",
-          "count": 100
-        },
-        {
-          "file": "nfl/dallas-cowboys/part-0002.json",
-          "count": 100
-        },
-        {
-          "file": "nfl/dallas-cowboys/part-0003.json",
-          "count": 100
-        },
-        {
-          "file": "nfl/dallas-cowboys/part-0004.json",
-          "count": 100
-        },
-        {
-          "file": "nfl/dallas-cowboys/part-0005.json",
           "count": 64
         }
       ]
@@ -2056,7 +2056,7 @@
     },
     {
       "category": "ncaa/en",
-      "articles": 423,
+      "articles": 425,
       "files": [
         {
           "file": "ncaa/en/part-0001.json",
@@ -2076,7 +2076,7 @@
         },
         {
           "file": "ncaa/en/part-0005.json",
-          "count": 23
+          "count": 25
         }
       ]
     },
@@ -2434,7 +2434,7 @@
     },
     {
       "category": "football/en",
-      "articles": 297,
+      "articles": 298,
       "files": [
         {
           "file": "football/en/part-0001.json",
@@ -2446,7 +2446,7 @@
         },
         {
           "file": "football/en/part-0003.json",
-          "count": 97
+          "count": 98
         }
       ]
     },
@@ -2470,7 +2470,7 @@
     },
     {
       "category": "nfl/en",
-      "articles": 293,
+      "articles": 294,
       "files": [
         {
           "file": "nfl/en/part-0001.json",
@@ -2482,7 +2482,7 @@
         },
         {
           "file": "nfl/en/part-0003.json",
-          "count": 93
+          "count": 94
         }
       ]
     },
@@ -2750,7 +2750,7 @@
     },
     {
       "category": "football/spanish-football",
-      "articles": 186,
+      "articles": 187,
       "files": [
         {
           "file": "football/spanish-football/part-0001.json",
@@ -2758,7 +2758,7 @@
         },
         {
           "file": "football/spanish-football/part-0002.json",
-          "count": 86
+          "count": 87
         }
       ]
     },
@@ -2819,6 +2819,20 @@
       ]
     },
     {
+      "category": "futbol/album",
+      "articles": 173,
+      "files": [
+        {
+          "file": "futbol/album/part-0001.json",
+          "count": 100
+        },
+        {
+          "file": "futbol/album/part-0002.json",
+          "count": 73
+        }
+      ]
+    },
+    {
       "category": "tiramillas/lujo",
       "articles": 173,
       "files": [
@@ -2829,20 +2843,6 @@
         {
           "file": "tiramillas/lujo/part-0002.json",
           "count": 73
-        }
-      ]
-    },
-    {
-      "category": "futbol/album",
-      "articles": 172,
-      "files": [
-        {
-          "file": "futbol/album/part-0001.json",
-          "count": 100
-        },
-        {
-          "file": "futbol/album/part-0002.json",
-          "count": 72
         }
       ]
     },
@@ -3921,21 +3921,21 @@
       ]
     },
     {
+      "category": "nfl/indianapolis-colts",
+      "articles": 66,
+      "files": [
+        {
+          "file": "nfl/indianapolis-colts/part-0001.json",
+          "count": 66
+        }
+      ]
+    },
+    {
       "category": "juegos-olimpicos",
       "articles": 65,
       "files": [
         {
           "file": "juegos-olimpicos/part-0001.json",
-          "count": 65
-        }
-      ]
-    },
-    {
-      "category": "nfl/indianapolis-colts",
-      "articles": 65,
-      "files": [
-        {
-          "file": "nfl/indianapolis-colts/part-0001.json",
           "count": 65
         }
       ]
